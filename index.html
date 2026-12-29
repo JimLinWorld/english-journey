@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- 英文學習旅程 v1.0.0｜© 2026 Jim Lin 版權所有｜非營利使用 -->
+<!-- 英文學習旅程 v1.0.0｜© 2026 Jim Lin. All Rights Reserved.｜非營利使用 -->
 <html lang="zh-Hant"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>英文學習旅程</title>
@@ -186,6 +186,7 @@ button.off:disabled{border-style:dashed;box-shadow:none;color:var(--text-muted)}
 .hm button:disabled{border-style:dashed;box-shadow:none;cursor:not-allowed}.hm button:disabled b,.hm button:disabled .st,.hm button:disabled svg{color:var(--text-muted)}.hm button:disabled svg{opacity:.7}
 .lcr{gap:8px}.lcr p{flex:1;min-width:0}.lcr select{flex:none;width:auto;min-height:44px}.lcr button{flex:none;padding:6px 14px}
 .lcr select{font:inherit;font-size:.92rem;color:inherit;background:var(--btn);border:2px solid var(--border);border-radius:12px;padding:0 6px}
+.op.no svg{flex:none;width:22px;height:22px;color:var(--ref)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head>
 <body><main id="app"><p class="c mu">字庫載入中…</p></main>
@@ -2673,11 +2674,11 @@ function answer(i){if(!g||g.lock)return;g.lock=true;hush();const q=g.q[g.k],w=ID
   if(g.mode==="review"&&ok){const n=missSum(q.id);if(!n)g.out=[...(g.out||[]),q.id];mv=n?`<p>這個字再答對 ${n} 次，就會移出錯題</p>`:"<p><b>已移出錯題</b></p>"}
   save();if(!ok)app.classList.add("hurt");$(".qb").outerHTML=bar();
   if(!q.listen)$("#qt").innerHTML=qbox(q,q.right);
-  app.querySelectorAll(".op").forEach((b,j)=>{b.disabled=true;if(j===q.ans){b.classList.add("ok");b.insertAdjacentHTML("beforeend","<em>✓ 正解</em>")}else if(j===i){b.classList.add("no");b.insertAdjacentHTML("beforeend","<em>✗ 你選的</em>")}});
+  app.querySelectorAll(".op").forEach((b,j)=>{b.disabled=true;if(j===q.ans){b.classList.add("ok");b.insertAdjacentHTML("beforeend","<em>✓ 正解</em>")}else if(j===i){b.classList.add("no");b.insertAdjacentHTML("beforeend","<em>✗ 你選的</em>");if(q.t==="shape"){b.disabled=false;b.dataset.do="osay";b.setAttribute("aria-label",`朗讀你選的 ${q.opts[i]}`);b.insertAdjacentHTML("beforeend",SPK)}}}); // 聽音選拼字答錯：選錯的選項也能點來聽，和正解比較
   const last=g.k===g.q.length-1;
   $("#fb").innerHTML=`<div class="fb ${ok?"":"bad"}"><h2>${ok?"答對了！":free()?"答錯了":lost()>lives()?"答錯了":dead()?`答錯了，心用完了${last?"":"，還可以繼續作答"}`:`答錯了，剩 ${lives()-lost()} 顆心`}</h2>${ok?"":`<p>正確答案：<b class="${q.en?"en":""}">${esc(q.right)}</b></p>`}${q.note?`<p>${esc(q.note)}</p>`:""}${mv}</div>${q.gap?gapInfo(q,w):info(w)}<div class="nx"><button class="main full" data-do="next">${last?"看結果":"下一題"}</button></div>`;
   $(".nx button").focus({preventScroll:true});
-  const A=app.getBoundingClientRect(),over=$(".fb").getBoundingClientRect().top-A.top-($(".op.ok").offsetHeight+24);
+  const A=app.getBoundingClientRect(),no=q.t==="shape"&&$(".op.no"),over=Math.min($(".fb").getBoundingClientRect().top-A.top-($(".op.ok").offsetHeight+24),no?no.getBoundingClientRect().top-A.top-12:1/0); // 選錯的選項可點來聽，捲動後要留在畫面上
   app.scrollTo({top:app.scrollTop+over,behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
 function next(){if(!g?.lock)return;if(++g.k<g.q.length)return ask();result()}
 
@@ -2873,7 +2874,7 @@ function cyc(d){const L=CYC[d.k].map(x=>x[0]);O[d.k]=L[(L.indexOf(O[d.k])+1)%L.l
 function opt(d){O[d.k]=+d.v;save();if(view!=="walk")return testset();if(d.k!=="plv")return redeck();const on=P.on;pauseWalk();deck(true);on&&P.L.length?loop():drawWalk()}
 
 /* ===== 設定 ===== */
-function settings(){const r=document.documentElement,o=modal("設定",`${me()?`<h3><label for="pn">使用者名字</label></h3><form class="nr"><input id="pn" maxlength="12" autocomplete="off" value="${esc(me().name)}"><button class="main">儲存</button></form><p class="nm" role="status"></p><button class="full" data-do="login">切換使用者</button>`:""}<h3>外觀主題</h3><div class="sk">${SKINS.map(([k,n,a,b])=>`<button data-k="${k}"><span class="dot" style="background:linear-gradient(135deg,${a} 50%,${b} 50%)"></span>${n}</button>`).join("")}</div><h3>字體大小</h3><div class="fz">${[["std","標準"],["big","大"],["xl","特大"]].map(([k,n])=>`<button data-f="${k}">${n}</button>`).join("")}</div><h3><label for="sr">英文朗讀速度</label></h3><div class="spd"><input id="sr" type="range" min="0.5" max="1.5" step="0.1" value="${SPD}" aria-valuetext="${SPD.toFixed(1)} 倍"><output id="so" for="sr">${SPD.toFixed(1)}x</output></div><div class="spl" aria-hidden="true"><span>0.5 慢</span><span>1.5 快</span></div><div class="row"><button data-try>▶ 試聽</button><button data-one>恢復 1.0x</button></div><p id="sm" class="mu c" role="status"></p>${me()?`<h3>學習紀錄</h3><button class="full" data-reset>清除 ${esc(me().name)} 的紀錄</button>`:""}<p class="cr">英文學習旅程 v1.0.0<br>© 2026 Jim Lin　版權所有<br>單字範圍參考教育部十二年國教英語文課綱「參考字彙表」與大學入學考試中心《高中英文參考詞彙表》（111 學年度起適用）。詞彙表著作權屬大考中心，本網頁為非營利使用。<br>紀錄儲存在這個瀏覽器，清除瀏覽資料會一併刪除。</p>`);
+function settings(){const r=document.documentElement,o=modal("設定",`${me()?`<h3><label for="pn">使用者名字</label></h3><form class="nr"><input id="pn" maxlength="12" autocomplete="off" value="${esc(me().name)}"><button class="main">儲存</button></form><p class="nm" role="status"></p><button class="full" data-do="login">切換使用者</button>`:""}<h3>外觀主題</h3><div class="sk">${SKINS.map(([k,n,a,b])=>`<button data-k="${k}"><span class="dot" style="background:linear-gradient(135deg,${a} 50%,${b} 50%)"></span>${n}</button>`).join("")}</div><h3>字體大小</h3><div class="fz">${[["std","標準"],["big","大"],["xl","特大"]].map(([k,n])=>`<button data-f="${k}">${n}</button>`).join("")}</div><h3><label for="sr">英文朗讀速度</label></h3><div class="spd"><input id="sr" type="range" min="0.5" max="1.5" step="0.1" value="${SPD}" aria-valuetext="${SPD.toFixed(1)} 倍"><output id="so" for="sr">${SPD.toFixed(1)}x</output></div><div class="spl" aria-hidden="true"><span>0.5 慢</span><span>1.5 快</span></div><div class="row"><button data-try>▶ 試聽</button><button data-one>恢復 1.0x</button></div><p id="sm" class="mu c" role="status"></p>${me()?`<h3>學習紀錄</h3><button class="full" data-reset>清除 ${esc(me().name)} 的紀錄</button>`:""}<p class="cr">英文學習旅程 v1.0.0<br>© 2026 Jim Lin. All Rights Reserved.<br>單字範圍參考教育部十二年國教英語文課綱「參考字彙表」與大學入學考試中心《高中英文參考詞彙表》（111 學年度起適用）。詞彙表著作權屬大考中心，本網頁為非營利使用。<br>紀錄儲存在這個瀏覽器，清除瀏覽資料會一併刪除。</p>`);
   const mark=()=>o.querySelectorAll("[data-k],[data-f]").forEach(b=>{const on=b.dataset.k?b.dataset.k===r.dataset.skin:b.dataset.f===r.dataset.fs;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});mark();
   const sr=o.querySelector("#sr"),setSpd=v=>{SPD=fixSpd(v);sr.value=SPD;sr.setAttribute("aria-valuetext",SPD.toFixed(1)+" 倍");o.querySelector("#so").textContent=SPD.toFixed(1)+"x";ls.set("ew_rate",SPD)};
   sr.oninput=()=>setSpd(sr.value);const tryIt=()=>{o.querySelector("#sm").textContent="";speak([{x:"Practice makes perfect. You can do it!",l:"en"}])};sr.onchange=tryIt;o.querySelector("[data-try]").onclick=tryIt;o.querySelector("[data-one]").onclick=()=>{setSpd(1);tryIt()};
@@ -2885,7 +2886,7 @@ function settings(){const r=document.documentElement,o=modal("設定",`${me()?`<
 const DO={settings,again,login:()=>login(),pick,lib,lsub:d=>{B[d.k]=d.v;B.max=40;drawLib();app.querySelector(`[data-do=lsub][data-k=${d.k}].on`)?.focus({preventScroll:true})},lrow:d=>{hush();B.open=B.open===d.id?"":d.id;drawLib()},lmore:()=>{B.max+=40;drawLib()},goto:d=>{setCh(+d.c);stage(+d.n)},home,map,add,enrich,savew,restore,bank,testset,testgo,walk,lwalk,review,next,words:d=>words(+d.n),
   level:d=>{lv=+d.n;openCh();L0();O.lv=lv;save();map()},chap:d=>{setCh(+d.n);map()},edit:d=>edit(IDX.get(d.id)),alv:d=>{addLv=+d.l;app.querySelectorAll("[data-do=alv]").forEach(b=>{const on=+b.dataset.l===addLv;b.className=on?"on":"";b.setAttribute("aria-pressed",on)})},
   stage:d=>stage(+d.n),play:d=>play(+d.n,+d.p),brawl:d=>brawl(+d.n),quit:()=>g.mode==="bank"?bank():g.mode==="review"?home():map(),
-  ans:d=>answer(+d.i),hear:d=>hear(+d.r,!!d.fix),peek:(d,b)=>{const q=g.q[g.k];b.outerHTML=`<p class="c en" style="font-size:1.2rem">${esc(q.say[0].x)}</p>`},
+  ans:d=>answer(+d.i),osay:d=>speak([{x:g.q[g.k].opts[+d.i],l:"en"}]),hear:d=>hear(+d.r,!!d.fix),peek:(d,b)=>{const q=g.q[g.k];b.outerHTML=`<p class="c en" style="font-size:1.2rem">${esc(q.say[0].x)}</p>`},
   gsay,one:(d,b)=>{const w=IDX.get(idOf(b));cardSpeak(b,[{x:w[d.k],l:"en",k:d.k==="word"?"w":"s"}])},seq:(d,b)=>cardSpeak(b,seqOf(IDX.get(idOf(b)))),
   unkeep:(d,b)=>unkeep(idOf(b)),
   keep:(d,b)=>{const id=idOf(b);setlv(id,1)},
