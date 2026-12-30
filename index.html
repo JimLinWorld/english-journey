@@ -23,7 +23,7 @@ html{font-size:18px;background:var(--bg-main);padding:env(safe-area-inset-top,0)
 :root[data-fs=big]{font-size:21px}:root[data-fs=xl]{font-size:24px}
 body{margin:0;font-family:Huninn,"PingFang TC","Noto Sans TC","Noto Sans CJK TC",sans-serif;color:var(--text-main);background:var(--bg-main);overflow-x:clip}
 :root[data-skin=default] body{background:linear-gradient(#241b45,#11243d) fixed}
-#app{--serif:"Songti TC","Noto Serif TC","Noto Serif CJK TC",serif;width:calc(100% - 12px);max-width:480px;height:calc(100dvh - 12px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));margin:6px auto;padding:12px;overflow-y:auto;overscroll-behavior:contain;background:var(--panel);border:2px solid var(--frame);outline:3px dashed var(--frame-dash);border-radius:24px}
+#app{--serif:"Songti TC","Noto Serif TC","Noto Serif CJK TC",serif;width:calc(100% - 12px);max-width:480px;height:calc(100vh - 12px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));height:calc(100dvh - 12px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));margin:6px auto;padding:12px;overflow-y:auto;overscroll-behavior:contain;background:var(--panel);border:2px solid var(--frame);outline:3px dashed var(--frame-dash);border-radius:24px}
 #app.hurt{border-color:#ff4d6d;box-shadow:inset 0 0 0 4px #ff4d6d}
 p{margin:5px 0}h1,h2,h3{margin:0;color:var(--title);font-family:var(--serif)}
 i.it{font-family:"Libre Baskerville","Baskerville","Times New Roman",serif;font-style:italic;font-size:.94em}
@@ -48,7 +48,7 @@ button.main{background:var(--accent);color:var(--accent-text);border-color:var(-
 .topic{display:block;width:100%;text-align:left;padding:14px;margin:0 0 12px;border:1px solid var(--accent);border-radius:12px}
 .topic h2{font-size:1.3rem}.topic .top{display:flex;align-items:center;gap:12px}.topic .em{flex:none;width:58px;height:58px;border-radius:50%;background:var(--scene);color:var(--accent);display:grid;place-items:center}.topic .em svg{width:36px;height:36px}
 .topic:disabled{border-style:dashed;border-color:var(--border);box-shadow:none}.topic:disabled h2{color:var(--text-muted)}
-.bar{height:8px;border-radius:4px;background:color-mix(in srgb,var(--text-muted) 30%,transparent);margin:10px 0 4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.bar{height:8px;border-radius:4px;background:var(--border);background:color-mix(in srgb,var(--text-muted) 30%,transparent);margin:10px 0 4px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
 /* 關卡 */
 .go{font-family:var(--serif);font-size:1.1rem;line-height:1.35}.go small{display:block;font-family:Huninn,"PingFang TC",sans-serif;font-weight:400;font-size:.8rem}
 .pg{display:flex;align-items:center;gap:8px;margin:6px 0}.pg button{width:48px;padding:0}.pg p{flex:1;margin:0;text-align:center;font-family:var(--serif)}.pg small{display:block;font-family:Huninn,"PingFang TC",sans-serif}
@@ -60,7 +60,7 @@ button.main{background:var(--accent);color:var(--accent-text);border-color:var(-
 .grid small{color:var(--ref);font-size:.68rem;letter-spacing:1px}.grid svg{width:16px;height:16px}
 .tiles{display:flex;gap:8px;margin-top:12px}.tiles button{flex:1;padding-inline:4px;font-size:min(1rem,19px);border:1px solid var(--accent);border-radius:10px}.tiles b{display:block;color:var(--ref)}
 /* 作答 */
-.qb{display:flex;align-items:center;gap:8px}.qb button{padding:4px 10px;font-size:.9rem}.seg{flex:1;display:flex;gap:3px}.seg i{flex:1;height:8px;border-radius:4px;background:color-mix(in srgb,var(--text-muted) 35%,transparent)}.seg i.ok{background:var(--ok-line)}.seg i.no{background:var(--no-line)}.seg i.cur{background:var(--accent)}
+.qb{display:flex;align-items:center;gap:8px}.qb button{padding:4px 10px;font-size:.9rem}.seg{flex:1;display:flex;gap:3px}.seg i{flex:1;height:8px;border-radius:4px;background:var(--border);background:color-mix(in srgb,var(--text-muted) 35%,transparent)}.seg i.ok{background:var(--ok-line)}.seg i.no{background:var(--no-line)}.seg i.cur{background:var(--accent)}
 .hearts{display:flex;gap:2px}.hearts svg{width:19px;height:19px;fill:#ff4d6d}.hearts svg.x{fill:none;stroke:var(--text-muted);stroke-width:2}
 .nb{white-space:nowrap;color:var(--ref)}.lv{text-align:center;color:var(--text-muted);font-size:.84rem;margin:8px 0 4px}
 .q{background:var(--qcard);border:1px solid var(--accent);border-radius:10px;box-shadow:inset 0 0 0 3px var(--qcard),inset 0 0 0 4px color-mix(in srgb,var(--accent) 40%,transparent);padding:15px 14px;margin:0 0 10px;font-family:var(--serif);font-weight:700;font-size:1.18rem;line-height:1.6}
@@ -97,7 +97,7 @@ div.op{border:2px solid;padding:10px 14px;min-height:50px}.op>span{flex:1}.op em
 .tm{border:1px solid var(--border);border-radius:12px;background:var(--qcard);margin:7px 0}.tm summary{cursor:pointer;padding:10px 12px;display:flex;justify-content:space-between;gap:10px;align-items:baseline;list-style:none}.tm summary::-webkit-details-marker{display:none}.tm summary span{text-align:right;font-size:.86rem;color:var(--text-muted)}.tm div{padding:0 12px 10px;line-height:1.65;font-size:.94rem}
 /* 登入與設定 */
 .who{padding:14px;border:1px solid var(--accent);border-radius:12px;background:var(--bg-card)}.who label{display:block;text-align:center;color:var(--title);font-family:var(--serif);font-weight:700;font-size:1.2rem;margin-bottom:8px}.who input{width:100%;text-align:center}
-.mask{position:fixed;inset:0;z-index:9;background:#000a;display:flex;padding:14px;overflow-y:auto}.set{margin:auto;width:100%;max-width:400px;padding:14px;background:var(--bg-card);border:2px solid var(--border);border-radius:20px}.set h3{font-size:1rem;margin:14px 0 6px}.set .hd .x{width:44px;padding:0}
+.mask{position:fixed;top:0;right:0;bottom:0;left:0;z-index:9;background:#000a;display:flex;padding:14px;overflow-y:auto}.set{margin:auto;width:100%;max-width:400px;padding:14px;background:var(--bg-card);border:2px solid var(--border);border-radius:20px}.set h3{font-size:1rem;margin:14px 0 6px}.set .hd .x{width:44px;padding:0}
 .sk{display:grid;grid-template-columns:1fr 1fr;gap:8px}.sk button{display:flex;align-items:center;gap:8px;padding:8px 10px;font-size:.9rem;text-align:left}.on{border-color:var(--accent)!important}.sk .on,.fz .on{box-shadow:0 0 0 2px var(--accent)}.dot{flex:none;width:22px;height:22px;border-radius:50%;border:1px solid #8888}
 .cr{margin:14px 0 0;padding-top:10px;border-top:1px solid var(--border);text-align:center;font-size:.8rem;line-height:1.6;color:var(--text-muted)}.nr{display:flex;gap:8px}.nr input{flex:1;font-size:max(16px,1rem)}.nm{min-height:1.4em;margin:4px 0 0;font-size:.84rem;color:var(--good-text)}.nm.err{color:var(--bad-head)}
 .fz{display:flex;gap:8px}.fz button{flex:1;padding:8px 2px}
@@ -129,7 +129,7 @@ mark{background:none;color:var(--ref);font-weight:700;border-bottom:2px solid cu
 .six{grid-template-columns:repeat(6,minmax(0,1fr))}
 .phase{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:8px 0;line-height:1.35}.phase b{display:block}.phase>span:first-child{flex:none;width:3.4em;color:var(--accent);letter-spacing:1px;text-align:center}.phase.main>span:first-child{color:inherit}.phase small{font-size:.8rem;opacity:.85}
 .stars .crn svg{width:1.3em;height:1.3em}
-.sw{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin:8px 0}.sw>span:first-child{flex:1}.sw small{display:block;color:var(--text-muted);font-size:.8rem}.sw i{flex:none;width:50px;height:28px;border-radius:14px;background:color-mix(in srgb,var(--text-muted) 45%,transparent);position:relative;transition:background .2s}.sw i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s}.sw[aria-checked=true] i{background:var(--ok-line)}.sw[aria-checked=true] i::after{transform:translateX(22px)}
+.sw{display:flex;align-items:center;gap:10px;width:100%;text-align:left;margin:8px 0}.sw>span:first-child{flex:1}.sw small{display:block;color:var(--text-muted);font-size:.8rem}.sw i{flex:none;width:50px;height:28px;border-radius:14px;background:var(--border);background:color-mix(in srgb,var(--text-muted) 45%,transparent);position:relative;transition:background .2s}.sw i::after{content:"";position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;transition:transform .2s}.sw[aria-checked=true] i{background:var(--ok-line)}.sw[aria-checked=true] i::after{transform:translateX(22px)}
 .opt{display:flex;align-items:center;gap:8px;margin:7px 0}.opt>span{flex:none;width:4.2em;font-size:.88rem;color:var(--text-muted)}.opt>div{flex:1;display:flex;gap:6px}.opt button{flex:1;padding:4px 2px;font-size:.88rem;border-radius:12px;box-shadow:none}.opt .on{background:var(--sel);color:var(--sel-text);border-color:var(--title)!important}
 .deck{min-height:230px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:16px 12px;border:2px solid var(--accent);border-radius:12px;background:var(--qcard);box-shadow:inset 0 0 0 4px var(--qcard),inset 0 0 0 5px var(--accent);margin:0 0 10px;line-height:1.5}
 .deck .w{font-size:1.9rem;color:var(--title);font-weight:700;overflow-wrap:anywhere}.deck p{margin:4px 0}.deck .hl{margin-inline:0}
@@ -207,7 +207,9 @@ button.off:disabled{border-style:dashed;box-shadow:none;color:var(--text-muted)}
 <meta name="theme-color" content="#241b45">
 <script>// 瀏覽器網址列跟著主題換色
 function barColor(){const e=document.documentElement;document.querySelector("meta[name=theme-color]").content=e.dataset.skin==="default"?"#241b45":getComputedStyle(e).getPropertyValue("--bg-main").trim()}barColor()</script></head>
-<body><main id="app"><div class="ld" role="status"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-4-4-11-4-17-3v27c6-1 13-1 17 3 4-4 11-4 17-3V10c-6-1-13-1-17 3zM24 13v27"/></svg><b>英文學習旅程</b><span class="ldb"><i></i></span><p class="mu">載入中…</p></div></main>
+<body><main id="app"><div class="ld" role="status"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-4-4-11-4-17-3v27c6-1 13-1 17 3 4-4 11-4 17-3V10c-6-1-13-1-17 3zM24 13v27"/></svg><b>英文學習旅程</b><span class="ldb"><i></i></span><p class="mu" id="ldm">載入中…</p></div><noscript><style>.ld{min-height:60%}#ldm,.ldb{display:none}</style><p class="c">這裡只是檔案預覽，不能執行程式。請用 Safari 或 Chrome 開啟網站的網址。</p></noscript></main>
+<script>// 程式沒有啟動時說明原因（舊寫法，讓很舊的瀏覽器也能執行）
+setTimeout(function(){var m=document.getElementById("ldm");if(m)m.textContent="打不開：手機或瀏覽器的版本可能太舊，請更新系統後再試。"},6000)</script>
 <script>
 {
 /* ===== 設定 ===== */
@@ -240,11 +242,11 @@ const DEF={tlv:[1,2],tn:10,auto:true,plv:0,ord:"seq",rep:1,gap:1,mask:"all"};
 let root={users:[],cur:0},db=blank(),O={...DEF};
 const readLS=k=>{try{const d=JSON.parse(ls.get(k));return d&&typeof d==="object"?d:null}catch(e){return null}};
 {const d=readLS("ew2");if(Array.isArray(d?.users))root=d;else{const old=readLS("ew1");if(old&&(Object.keys(old.stars||{}).length||Object.keys(old.bank||{}).length||Object.keys(old.miss||{}).length))root.old=old}} // 舊版單人紀錄，交給第一位輸入名字的使用者
-const save=()=>{for(const k of ["bank","miss","custom"])for(const i in db[k]){const l=IDX.get(i)?._lv;if(l&&l!==2000&&!isUser(i))(db.src||={})[i]=l}ls.set("ew2",JSON.stringify(root))};
+const save=()=>{for(const k of ["bank","miss","custom"])for(const i in db[k]){const l=IDX.get(i)?._lv;if(l&&l!==2000&&!isUser(i))(db.src=db.src||{})[i]=l}ls.set("ew2",JSON.stringify(root))};
 const me=()=>root.users.find(u=>u.id===root.cur);
 function loadUser(){ // 換人時先把字庫還原，再套用這位使用者的自訂單字
   for(const [id,j] of ORIG){const w=IDX.get(id);if(!w)continue;for(const k in w)delete w[k];Object.assign(w,JSON.parse(j))}ORIG.clear();[...IDX.keys()].filter(isUser).forEach(i=>IDX.delete(i));
-  db=me()||blank();for(const [k,v] of Object.entries(blank()))db[k]||=v;O=db.opt=Object.assign({...DEF},db.opt);
+  db=me()||blank();for(const [k,v] of Object.entries(blank()))db[k]=db[k]||v;O=db.opt=Object.assign({...DEF},db.opt);
   for(const m of Object.values(db.miss))if(m.word){m.mean=(m.mean||0)+m.word;delete m.word} // 更早版本的「看義選字」併入 T5
   Object.keys(db.custom).forEach(applyCustom);if((db.v||0)<7){ // v7：舊單字與舊關卡全部移除，連同收藏、答錯紀錄與星星
     for(const k of ["stars","crown"])for(const x of Object.keys(db[k]))if(!db.v||/-99-/.test(x))delete db[k][x];
@@ -262,7 +264,7 @@ for(const l of LEVELS){const f=FILES[l];LIB[l]={level:l,total:f?.total||0,chapte
 const LOADED=new Set(),LOADING={},STALE=new Set(),WEB=/^http/.test(location.protocol);
 const fileUrl=l=>`words-${l}.js${WEB?`?v=${FILES[l].v}`:""}`;
 // 用載入程式檔的方式帶入單字（不是讀取資料檔），電腦上直接點兩下開啟也能用
-function load(l){if(LOADED.has(l)||!FILES[l])return Promise.resolve();return LOADING[l]||=loadFile(l,fileUrl(l)).catch(()=>loadFile(l,`words-${l}.js`)).catch(e=>{delete LOADING[l];throw e})} // 帶版本的網址失敗時，再試一次不帶版本的
+function load(l){if(LOADED.has(l)||!FILES[l])return Promise.resolve();return LOADING[l]=LOADING[l]||loadFile(l,fileUrl(l)).catch(()=>loadFile(l,`words-${l}.js`)).catch(e=>{delete LOADING[l];throw e})} // 帶版本的網址失敗時，再試一次不帶版本的
 function loadFile(l,url){return new Promise((ok,no)=>{const s=document.createElement("script");s.src=url;
   s.onload=()=>{const d=window.EW_WORDS?.[l];if(!d||!addLevel(d.data)){s.onerror();return}delete window.EW_WORDS[l];s.remove();LOADED.add(l);if(d.v!==FILES[l].v)STALE.add(l);
     for(const i of Object.keys(db.custom))if(!isUser(i)&&IDX.get(i)?._lv===l){ORIG.delete(i);applyCustom(i)}
@@ -276,7 +278,7 @@ const ORIG=new Map(),isUser=id=>id.startsWith("u_");
 function applyCustom(id){const c=db.custom[id];if(!c)return;if(isUser(id))IDX.set(id,c);else if(IDX.has(id)){const w=IDX.get(id);if(!ORIG.has(id))ORIG.set(id,JSON.stringify(w));for(const k of ["wordForm","collocation","pattern"])if(c[k]&&w[k]&&!c[k].szh&&c[k].answer===w[k].answer&&c[k].prompt===w[k].prompt)c[k]=w[k];Object.assign(w,c)}}
 const chIds=(l=lv)=>(LIB[l]?.chapters||[]).map(c=>c.chapterId),chN=c=>`第 ${c} 章`;
 let lv=2000,ch=1,view="home";
-const openCh=()=>{const L=chIds(),c=db.opt.chs?.[lv];ch=L.includes(c)?c:L[0]},setCh=c=>{ch=c;(O.chs||={})[lv]=c;save()};
+const openCh=()=>{const L=chIds(),c=db.opt.chs?.[lv];ch=L.includes(c)?c:L[0]},setCh=c=>{ch=c;(O.chs=O.chs||{})[lv]=c;save()};
 const chap=(l=lv,c=ch)=>LIB[l]?.chapters.find(x=>x.chapterId===c);
 const stageOf=(s,l=lv,c=ch)=>chap(l,c)?.stages.find(x=>x.stageId===s);
 const key=(s,c=ch,l=lv)=>`${l}-${c}-${s}`;
@@ -323,7 +325,7 @@ function voiceFail(){const sm=document.getElementById("sm");if(sm)sm.textContent
   const q=g&&!g.lock&&g.q[g.k];if(q?.listen&&m&&!$("[data-do=peek]"))m.insertAdjacentHTML("afterend",'<button class="full" data-do="peek">先顯示文字作答</button>')}
 // 有兩種讀音的字，單獨唸時語音引擎可能唸錯（例如 live 唸成 /laɪv/），改用同音拼法朗讀；畫面文字不變
 const SAYAS={live:"liv",close:"cloze",use:"yews",read:"reed",lead:"leed",a:"uh",Excuse:"Excuse me","Ms.":"Miz",bow:"bough","a.m.":"A.M.","p.m.":"P.M.",PE:"P.E.",tear:"teer",tears:"teers"};
-const sayAs=(x,l)=>l!=="en"?x:Object.hasOwn(SAYAS,x)?SAYAS[x]:x.replace(/\bMs\.(?= )/g,"Miz").replace(/\bbow\b/g,"bough").replace(/\bPE\b/g,"P.E.");
+const sayAs=(x,l)=>l!=="en"?x:Object.prototype.hasOwnProperty.call(SAYAS,x)?SAYAS[x]:x.replace(/\bMs\.(?= )/g,"Miz").replace(/\bbow\b/g,"bough").replace(/\bPE\b/g,"P.E.");
 const seqOf=w=>[{x:w.word,l:"en",k:"w"},{x:w.posZh,l:"zh",k:"p"},{x:w.sentence,l:"en",k:"s"}];
 
 /* ===== 干擾選項：編輯距離 + 字首 + 字長 ===== */
@@ -351,11 +353,11 @@ const chunks=(w,x)=>{const L=uniq(pool(w._lv).flatMap(y=>y.syllables||[]).filter
 // 單音節字拆成「開頭子音 + 韻尾」，仍可出拆解題
 const pieces=w=>{const S=(w.syllables||[]).filter(Boolean);if(S.length>1)return S;const m=w.word.match(/^([^aeiouy]+)(.+)$/i)||w.word.match(/^([aeiouy]+)([^aeiouy].*)$/i);return m?[m[1],m[2]]:S};
 // T7：同字根變化形，不足時補常見字尾
-function inflect(w,pos){const cvc=/^[^aeiou]*[aeiou][bdgmnprt]$/.test(w),b=w.endsWith("e")?w.slice(0,-1):cvc?w+w.at(-1):/[^aeiou]y$/.test(w)?w.slice(0,-1)+"i":w,ing=/[^aeiou]y$/.test(w)?w+"ing":b+"ing",es=/(s|x|z|ch|sh)$/.test(w)?w+"es":/[^aeiou]y$/.test(w)?w.slice(0,-1)+"ies":w+"s",iy=/y$/.test(w)?w.slice(0,-1)+"i":w,ly=/[^aeiou]le$/.test(w)?w.slice(0,-1)+"y":iy+"ly";
+function inflect(w,pos){const cvc=/^[^aeiou]*[aeiou][bdgmnprt]$/.test(w),b=w.endsWith("e")?w.slice(0,-1):cvc?w+w.slice(-1):/[^aeiou]y$/.test(w)?w.slice(0,-1)+"i":w,ing=/[^aeiou]y$/.test(w)?w+"ing":b+"ing",es=/(s|x|z|ch|sh)$/.test(w)?w+"es":/[^aeiou]y$/.test(w)?w.slice(0,-1)+"ies":w+"s",iy=/y$/.test(w)?w.slice(0,-1)+"i":w,ly=/[^aeiou]le$/.test(w)?w.slice(0,-1)+"y":iy+"ly";
   return pos==="v."?{s:es,ed:b+"ed",ing}:pos==="adj."?{adv:ly,n:iy+"ness"}:pos==="n."?{pl:es,adj:iy+"ful",ly}:{ly:iy+"ly",n:iy+"ness",s:es}}
 const forms=w=>uniq([w.word,...Object.values(w.derivatives||{}),...Object.values(inflect(w.word,w.pos)),...Object.values(inflect(w.word,"v."))]);
 // 在例句中找目標單字：先找原形，再找規則變化形（避免 car 誤中 careful）
-const hitOf=w=>{for(const f of [w.word,...Object.values(inflect(w.word,"v.")),...Object.values(inflect(w.word,"n.")),...Object.values(w.derivatives||{})]){const m=w.sentence.match(new RegExp(`(?<![A-Za-z])${f}(?![A-Za-z])`,"i"));if(m)return m[0]}};
+const hitOf=w=>{for(const f of [w.word,...Object.values(inflect(w.word,"v.")),...Object.values(inflect(w.word,"n.")),...Object.values(w.derivatives||{})]){const m=w.sentence.match(new RegExp(`(^|[^A-Za-z])(${f})(?![A-Za-z])`,"i"));if(m)return m[2]}};
 
 /* ===== 題型引擎：每種題型由 JSON 欄位組題，欄位不足時回傳 null 改出別種 ===== */
 const quiz=(w,t,o)=>{const D=uniq(o.wrong).filter((x,i,a)=>x!==o.right&&(!o.en||a.findIndex(y=>y.toLowerCase()===x.toLowerCase())===i)).slice(0,3);if(D.length<3)return null;const opts=mix([o.right,...D]);delete o.wrong;return {id:w.id,t,...o,opts,ans:opts.indexOf(o.right)}};
@@ -500,7 +502,7 @@ function ask(){const q=g.q[g.k];g.lock=false;const t=g.mode==="stage"?`第 ${g.s
 const fullOf=q=>q.gap.replace("____",()=>q.right);
 const hear=(r,fixed=false)=>speak((g.lock&&g.q[g.k].gap?[{x:fullOf(g.q[g.k]),l:"en"}]:g.q[g.k].say).map(x=>({...x,k:"q"})),{rate:r,fixed});
 function answer(i){if(!g||g.lock)return;g.lock=true;hush();const q=g.q[g.k],w=IDX.get(q.id),ok=i===q.ans;g.log[g.k]={ok};
-  const m=db.miss[q.id]||={};if(!ok)m[q.t]=(m[q.t]||0)+1;else{const t=g.mode==="review"?q.mt:q.t;if(m[t]&&(g.mode==="brawl"||g.mode==="review")&&!--m[t])delete m[t]}if(!Object.keys(m).length)delete db.miss[q.id];
+  const m=db.miss[q.id]=db.miss[q.id]||{};if(!ok)m[q.t]=(m[q.t]||0)+1;else{const t=g.mode==="review"?q.mt:q.t;if(m[t]&&(g.mode==="brawl"||g.mode==="review")&&!--m[t])delete m[t]}if(!Object.keys(m).length)delete db.miss[q.id];
   let mv="";if(g.mode==="bank"&&g.auto&&db.bank[q.id]){const a=db.bank[q.id].lv,b=Math.min(5,Math.max(1,a+(ok?1:-1)));db.bank[q.id].lv=b;mv=a===b?`<p>單字庫等級維持 Lv.${a}</p>`:`<p>單字庫等級：Lv.${a} → <b>Lv.${b}</b></p>`}
   if(g.mode==="review"&&ok){const n=missSum(q.id);if(!n)g.out=[...(g.out||[]),q.id];mv=n?`<p>這個字再答對 ${n} 次，就會移出錯題</p>`:"<p><b>已移出錯題</b></p>"}
   save();if(!ok)app.classList.add("hurt");$(".qb").outerHTML=bar();
@@ -582,8 +584,8 @@ let addLv=1,job=0,sampler=null;
 // 音節切分：找出母音群，子音依可能的字首組合分配，字尾不發音的 e 併入前一節
 const ONSET=/^(ch|sh|th|ph|wh|qu|bl|br|cl|cr|dr|fl|fr|gl|gr|pl|pr|tr|tw|sk|sl|sm|sn|sp|st|sw|str|spr|spl|scr|thr|shr|chr)$/;
 function syllabify(word){const w=word.toLowerCase();if(!/^[a-z]+$/.test(w))return w.split(/[^a-z]+/).filter(Boolean);
-  const V=[...w.matchAll(/[aeiou]+|(?<=.)y(?![aeiou])/g)].map(m=>[m.index,m.index+m[0].length]);
-  if(V.length>1&&w.endsWith("e")&&V.at(-1)[0]===w.length-1&&!/[^aeiou]le$/.test(w))V.pop();
+  const V=[...w.matchAll(/[aeiou]+|y(?![aeiou])/g)].filter(m=>m.index||m[0]!=="y").map(m=>[m.index,m.index+m[0].length]);
+  if(V.length>1&&w.endsWith("e")&&V[V.length-1][0]===w.length-1&&!/[^aeiou]le$/.test(w))V.pop();
   const cuts=[];for(let i=1;i<V.length;i++){const a=V[i-1][1],c=w.slice(a,V[i][0]);let k=c.length>1?c.length-1:0;for(let n=Math.min(3,c.length);n>1;n--)if(ONSET.test(c.slice(-n))){k=c.length-n;break}cuts.push(a+k)}
   return [0,...cuts].map((x,i)=>w.slice(x,cuts[i]??w.length))}
 const txt=(x,n=200)=>typeof x==="string"?x.replace(/\s+/g," ").trim().slice(0,n):"";
