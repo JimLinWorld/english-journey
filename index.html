@@ -195,8 +195,9 @@ button.off:disabled{border-style:dashed;box-shadow:none;color:var(--text-muted)}
 .fam .v3{align-items:end}
 .lgo{margin:8px 0}.btest{margin:8px 0 0}.lgo button{display:flex;align-items:center;justify-content:center;gap:8px}.lgo svg,.vnav svg{width:20px;height:20px;flex:none}
 .vcnt{text-align:center;margin:2px 0 8px;color:var(--text-muted)}.vcnt b{color:var(--ref);font-size:1.15rem}
-.nx.vnav{display:grid;grid-template-columns:1fr 1fr;gap:10px}.vnav button{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;min-height:52px}
+.vnav{flex:none;padding-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.vnav button{display:flex;align-items:center;justify-content:center;gap:8px;margin:0;min-height:52px}
 .cr .up{display:inline-flex;align-items:center;min-height:36px;margin:0 8px;padding:2px 14px;font-size:.9rem;border-radius:10px;vertical-align:middle;width:auto}
+#app.vw{display:flex;flex-direction:column;overflow:hidden}.vbox{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;margin:0 -8px;padding:0 8px}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style></head>
 <body><main id="app"><p class="c mu">字庫載入中…</p></main>
@@ -2866,7 +2867,7 @@ const VI='<rect x="5" y="4" width="14" height="16" rx="2"/><path d="M9 9h6M9 13h
 function lview(){V={L:B.R,i:0,name:srcName(),back:"lib"};drawView()}
 function bview(){V={L:F.R,i:0,name:[F.lv&&`Lv.${F.lv} ${LVN[F.lv]}`,F.q.trim()&&`搜尋「${F.q.trim()}」`].filter(Boolean).join("・")||"全部單字",back:"bank"};drawView()}
 function vmove(n){V.i=Math.max(0,Math.min(V.L.length-1,V.i+n));drawView();(app.querySelector(`[data-do=vmove][data-n="${n}"]:not(:disabled)`)||app.querySelector("[data-do=vmove]:not(:disabled)"))?.focus({preventScroll:true})}
-function drawView(){const N=V.L.length;show(head(V.back==="lib"?`${lv} 單看單字`:"看單字",V.back)+`<button class="full src" data-do="${V.back}"><span><small class="mu">瀏覽範圍</small><b>${esc(V.name)}</b></span><span class="mu">${N} 字　更改 ›</span></button><p class="vcnt" role="status"><b>${V.i+1}</b> / ${N}</p>${info(IDX.get(V.L[V.i]))}<p id="vm" class="mu c" role="status"></p><div class="nx vnav"><button data-do="vmove" data-n="-1" ${V.i?"":"disabled"}>${svg(WI.prev)}上一個</button><button class="main" data-do="vmove" data-n="1" ${V.i<N-1?"":"disabled"}>下一個${svg(WI.next)}</button></div>`,"view")}
+function drawView(){const N=V.L.length;show(`<div class="vbox">${head(V.back==="lib"?`${lv} 單看單字`:"看單字",V.back)}<button class="full src" data-do="${V.back}"><span><small class="mu">瀏覽範圍</small><b>${esc(V.name)}</b></span><span class="mu">${N} 字　更改 ›</span></button><p class="vcnt" role="status"><b>${V.i+1}</b> / ${N}</p>${info(IDX.get(V.L[V.i]))}<p id="vm" class="mu c" role="status"></p></div><div class="vnav"><button data-do="vmove" data-n="-1" ${V.i?"":"disabled"}>${svg(WI.prev)}上一個</button><button class="main" data-do="vmove" data-n="1" ${V.i<N-1?"":"disabled"}>下一個${svg(WI.next)}</button></div>`,"view");app.className="vw"}
 function lwalk(){SRC={ids:B.R,name:srcName(),lv};P=null;walk()}
 function stopWalk(){if(P){P.on=false;P.tok=(P.tok||0)+1}}
 function deck(keepAt){const id=keepAt&&P?.L[P.i];let L=plist();if(O.ord==="mix")L=mix(L);P={L,i:Math.max(0,L.indexOf(id)),on:false,tok:(P?.tok||0)+1}}
