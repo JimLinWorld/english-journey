@@ -818,7 +818,7 @@ function gLevel(l){Q=null;gl=l;const s=gStat(l),nx=gNext(l),up=gN(l+1)?l+1:0,T=n
   show(`<div class="hd"><button data-do="home">‹ 返回首頁</button><h2>Level ${l}</h2><span class="sp" style="width:92px"></span></div><p class="c gsub">${GLV[l-1][0]}　<span class="mu">★ ${s.st} / ${s.n*3}</span>${s.all?'　<b class="acet">精熟</b>':s.ok?'　<b class="okt">已通過</b>':""}</p>
 ${s.ok&&up?`<button class="main full go" data-do="glevel" data-n="${up}">前往 Level ${up}<small>${GLV[up-1][0]}</small></button>`:""}${gWarmOn(l)?`<button class="full lb2" data-do="gwarm" data-n="${l}"><b>先複習 Level ${l-1}</b><span class="mu">3 題暖身，不扣心</span></button>`:""}${go||(up?"":'<p class="un c">這個 Level 的星星全部拿滿了！</p>')}
 <div class="gl gts">${gIds(l).map(i=>{const t=gTop(i),k=gSt(i);return `<button data-do="gtopic" data-t="${i}" class="${k===3?"ace":k?"dn":""} ${i===nx?"now":""}" aria-label="${i} ${esc(t.t)}，${k} 顆星"><span class="n">${i}</span><span class="t"><b>${esc(t.t)}</b><small class="en">${esc(t.e)}</small></span><span class="s" aria-hidden="true">${star(k)}</span></button>`}).join("")}</div>
-${db.gp[l]?'<p class="mu c">跳級測驗已通過</p>':`<button class="full lb2" data-do="gtest" data-n="${l}"><b>都會了？挑戰跳級測驗</b><span class="mu">10 題全對，這個 Level 直接通過</span></button>`}
+${db.gp[l]?'<p class="mu c">跳級測驗已通過</p>':`<button class="full lb2" data-do="gtest" data-n="${l}"><b>都會了？挑戰跳級測驗</b><span class="mu">${TST} 題全對，這個 Level 直接通過</span></button>`}
 <p class="mu c">每次 3 顆心，答對 8 題以上點亮一顆星。<br>1 顆星算通過，3 顆星是精熟。主題可以自由選。</p>`,"glevel")}
 
 /* 公式卡 */
@@ -852,7 +852,8 @@ const gEach=(id,p)=>{const t=gTop(id);return Array.from({length:PER},(_,i)=>gMak
 function gAlt(key,used){const [id,k]=key.split(":"),t=gTop(id);if(!t)return null;const L=t.q.map((x,i)=>i).filter(i=>t.q[i].k===k),F=L.filter(i=>!used.has(id+"/"+i));return L.length?gMake(t,mix(F.length?F:L)[0]):null}
 const gGo=x=>{Q={k:0,log:[],...x};if(Q.q.length)gAsk()};
 const gPlay=(id,p)=>p?gGo({m:"star",t:id,p,q:gEach(id,p)}):gShow(id,`<button class="main full gst" data-do="gstart" data-t="${id}">我看懂了，開始作答</button>`);
-function gTest(l){const S=gIds(l).map(i=>mix(gTop(i).q.map((_,n)=>n).filter(n=>n>=PER)).map(n=>[i,n])),q=[];for(let k=0;q.length<PER;k++)for(const s of S)if(q.length<PER&&s[k])q.push(gMake(gTop(s[k][0]),s[k][1]));
+const TST=20; // 跳級測驗的題數，全對才通過
+function gTest(l){const S=gIds(l).map(i=>mix(gTop(i).q.map((_,n)=>n).filter(n=>n>=PER)).map(n=>[i,n])),q=[];for(let k=0;q.length<TST;k++)for(const s of S)if(q.length<TST&&s[k])q.push(gMake(gTop(s[k][0]),s[k][1]));
   gGo({m:"test",l,q:q.sort((a,b)=>"24EO".indexOf(a.y)-"24EO".indexOf(b.y))})}
 // 進入新的 Level 前，先複習上一個 Level 的 3 題：常答錯的觀念優先，不夠再隨機補
 const gWarmOn=l=>gN(l-1)&&!db.gw[l]&&!gStat(l).st&&gStat(l-1).st>0;
@@ -916,7 +917,7 @@ function gResult(){const N=Q.q.length,r=Q.log.filter(x=>x?.ok).length,bad=N-r,id
   else if(Q.m==="fix")h=`<div class="res"><p class="mu">${id} ${esc(gTop(id).t)}</p><h1>${bad?"補強結果":"補強完成！"}</h1><p class="score">${r} / ${N}</p><p>${bad?`還有 ${bad} 題不熟，已留在「錯題複習」`:"這次答錯的觀念都答對了"}</p></div>${gSt(id)>Q.p?nextB(true):`<button class="main full" data-do="gplay" data-t="${id}" data-p="${Q.p}">再挑戰第 ${Q.p+1} 星</button>`}${back(gLv(id))}`;
   else if(Q.m==="warm"){db.gw[Q.l]=1;save();const nx=gNext(Q.l);h=`<div class="res"><p class="mu">Level ${Q.l-1} 複習</p><h1>${bad?"複習完成":"都還記得！"}</h1><p class="score">${r} / ${N}</p><p>${bad?"答錯的觀念已放進「錯題複習」":`可以開始 Level ${Q.l} 了`}</p></div><button class="main full" data-do="gplay" data-t="${nx}" data-p="0">開始　${nx} ${esc(gTop(nx).t)}</button>${back(Q.l)}`}
   else if(Q.m==="test"){const ok=!bad,up=gN(Q.l+1)?Q.l+1:0,W=uniq(Q.q.filter((_,i)=>!Q.log[i].ok).map(q=>q.t));if(ok){db.gp[Q.l]=1;save()}
-    h=`<div class="res"><p class="mu">Level ${Q.l} 跳級測驗</p><h1>${ok?`Level ${Q.l} 已通過！`:"還差一點"}</h1><p class="score">${r} / ${N}</p><p>${ok?"10 題全對，這個 Level 你已經會了。":"先補強下面的主題，再回來挑戰。"}</p></div>${W.map((i,n)=>`<button class="full ${n?"":"main"}" data-do="gtopic" data-t="${i}">補強 ${i} ${esc(gTop(i).t)}</button>`).join("")}${ok&&up?`<button class="main full" data-do="glevel" data-n="${up}">前往 Level ${up}</button>`:""}${ok?"":`<button class="full" data-do="gtest" data-n="${Q.l}">再測一次</button>`}${back(Q.l)}`}
+    h=`<div class="res"><p class="mu">Level ${Q.l} 跳級測驗</p><h1>${ok?`Level ${Q.l} 已通過！`:"還差一點"}</h1><p class="score">${r} / ${N}</p><p>${ok?`${TST} 題全對，這個 Level 你已經會了。`:"先補強下面的主題，再回來挑戰。"}</p></div>${W.map((i,n)=>`<button class="full ${n?"":"main"}" data-do="gtopic" data-t="${i}">補強 ${i} ${esc(gTop(i).t)}</button>`).join("")}${ok&&up?`<button class="main full" data-do="glevel" data-n="${up}">前往 Level ${up}</button>`:""}${ok?"":`<button class="full" data-do="gtest" data-n="${Q.l}">再測一次</button>`}${back(Q.l)}`}
   else{const n=gMiss().length;h=`<div class="res"><p class="mu">文法錯題複習</p><h1>${n?"複習結果":"錯題清空了！"}</h1><p class="score">${r} / ${N}</p><p>${n?`還有 ${n} 個觀念待複習`:"所有答錯的觀念都複習完了"}</p></div>${n?'<button class="main full" data-do="greview">再複習一次</button>':""}<button class="${n?"":"main "}full" data-do="home">回到首頁</button>`}
   show(h,"result")}
 function gResume(s){if(!s?.q?.length||s.k>=s.q.length||!s.q.every(q=>gTop(q.t)?.q[q.n]&&gTop(q.t).k[q.k]))return home();Q=s;Q.log=Q.log.slice(0,Q.k);gl=gLv(Q.t||`${Q.l||1}-1`);gAsk()}
