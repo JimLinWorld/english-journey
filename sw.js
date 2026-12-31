@@ -1,6 +1,6 @@
-// 英文學習旅程：把開過的網頁與單字檔留在手機裡，下次開啟更快，沒有網路也能用。學習紀錄不在這裡
+// 英文學習旅程：把開過的網頁與題庫檔留在手機裡，下次開啟更快，沒有網路也能用。學習紀錄不在這裡
 const C="english-journey-1",ROOT=new URL("./",self.location).pathname,FONT=["https://fonts.googleapis.com","https://fonts.gstatic.com"];
-const WORD=u=>u.origin===self.location.origin&&u.pathname.startsWith(ROOT)&&/^words-\d+\.js$/.test(u.pathname.slice(ROOT.length));
+const WORD=u=>u.origin===self.location.origin&&u.pathname.startsWith(ROOT)&&/^(words-\d+|grammar)\.js$/.test(u.pathname.slice(ROOT.length));
 self.addEventListener("install",()=>self.skipWaiting());
 self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(K=>Promise.all(K.filter(k=>k.startsWith("english-journey-")&&k!==C).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));
 // 單字檔網址帶有內容版本，存新版時刪掉同一個檔案的舊版

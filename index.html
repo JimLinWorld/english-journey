@@ -208,6 +208,35 @@ button.off:disabled{border-style:dashed;box-shadow:none;color:var(--text-muted)}
 /* 答題頁：先選答案，再按最下方固定的「確認」 */
 .cf{flex:none;padding-top:10px}.cf button{margin:0;min-height:54px;font-size:1.1rem;font-weight:700}.cf button:disabled{opacity:.55;border-style:dashed;box-shadow:none;cursor:not-allowed}
 .op.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent);background:var(--qcard)}
+/* ===== 文法 ===== */
+.gm h1{margin:6px 0 12px;font-size:1.8rem}.gm .seg2{margin-bottom:0}
+.gz{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin:14px 2px 6px}.gz b{color:var(--ref);font-size:1rem}.gz span{font-size:.86rem;color:var(--text-muted)}
+.gl{display:grid;gap:8px}.gl button{display:flex;align-items:center;gap:12px;padding:9px 14px;text-align:left;margin:0}.gl .n{flex:none;width:38px;height:38px;border-radius:50%;border:2px solid var(--accent);display:flex;align-items:center;justify-content:center;font:700 1.1rem var(--serif);color:var(--ref)}.gl .n svg{width:22px;height:22px}.gts .n,#gcl .n{width:42px;height:42px;font-size:.92rem}
+.gl .t{flex:1;min-width:0}.gl .t b{display:block;overflow-wrap:anywhere}.gl .t small{display:block;color:var(--text-muted);font-size:.86rem}.gl .s{flex:none;color:var(--ref);font-size:.94rem;text-align:right}.gl .s small{display:block;color:var(--text-main);font-size:.84rem}.gl .fv svg{width:22px;height:22px}
+.gl button.now{border:3px solid var(--accent)}.gl .dn .n{background:var(--ok-bg);border-color:var(--ok-line);color:var(--text-main)}.gl .ace .n{background:var(--accent);border-color:var(--accent-edge);color:var(--accent-text)}.gl .ace .n svg{fill:currentColor}
+.gts{margin:14px 0}.gsub{margin:0 0 10px}.okt,.acet{color:var(--ref)}
+.set.gcs,.gcm .set{border-color:var(--accent)}.gcm h2{font-size:1.15rem}.gfr{display:flex;justify-content:space-between;align-items:center}.gfv{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:4px 12px;margin:0;font-size:.9rem}.gfv svg{width:20px;height:20px;color:var(--ref)}
+.gcx .gr{margin:8px 0 0;line-height:1.65}.gcx h3{margin:14px 0 4px;font-size:.94rem;color:var(--ref)}.gcx p.sx{margin:0;line-height:1.7}.gcx p.mu{margin:2px 0 0;font-size:.92rem;line-height:1.6}.gst{margin-top:16px}
+.l2{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 8px;min-height:38px;color:var(--text-muted)}.l2 button{margin:0;padding:4px 14px;min-height:38px;font-size:.92rem;border-color:var(--accent);color:var(--ref)}
+.hb{display:block;margin:0 auto 10px;padding:6px 20px;min-height:42px;border-radius:99px;font-size:.95rem}.hx{border-left:4px solid var(--accent);background:var(--qcard);border-radius:8px;padding:9px 12px;margin:0 0 8px;line-height:1.6}.hx b{color:var(--ref)}mark.k{background:var(--accent);color:var(--accent-text);border-radius:5px;padding:0 5px;border:0;text-decoration:none}
+.wd{display:flex;flex-wrap:wrap;gap:9px;margin:0 0 12px}.wd button{margin:0;padding:8px 15px;font-size:1.1rem;min-height:46px}.wd button.u{opacity:.22;box-shadow:none}.sl{min-height:80px;border:2px dashed var(--border);border-radius:14px;padding:11px;align-content:flex-start;align-items:center}.sl button{border-color:var(--accent)}.sl.ok{border:2px solid var(--ok-line);background:var(--ok-bg)}.sl.no{border:2px solid var(--no-line);background:var(--no-bg)}.sl button:disabled,.sg button:disabled{opacity:1;color:var(--text-main);box-shadow:none}.ed{font-size:1.3rem;font-weight:700}
+.sg{margin-top:4px}.sg .sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent);background:var(--qcard)}.sg .ok{background:var(--ok-bg);border-color:var(--ok-line)}.sg .no{background:var(--no-bg);border-color:var(--no-line)}.ezh{margin:0;font-weight:700}.ezr{margin:0 0 10px;font-size:1.1rem}.ezr b{color:var(--ref)}
+.gq .q .stem{font-size:1.25rem}.gfs{display:flex;align-items:center;gap:10px}.gfs p{flex:1;min-width:0;margin:4px 0;font-size:1.1rem;font-weight:700}
+@media(orientation:landscape) and (max-height:560px){.gq>.l2{grid-column:1/-1}.gq>#gh{grid-column:1}.gq>#ops{grid-row:3/span 3}}
+.gsp{flex:none;width:46px;height:46px;min-height:46px;padding:0;margin:0;border-radius:50%;display:flex;align-items:center;justify-content:center;border-color:var(--accent);color:var(--ref)}.gsp svg{width:24px;height:24px}
+button[data-do=gfix] small,button.full[data-do=gplay] small{display:block;font-weight:400;font-size:.86rem}
+.gz b{white-space:nowrap}.gz span{text-align:right}
+/* 公式卡 */
+.gcx h3{margin:18px 0 6px;font-size:1rem}.gcx .gr{font-size:1.02rem}
+.stp{display:grid;gap:7px}.stp div{display:flex;gap:10px;align-items:flex-start;line-height:1.55}.stp span{flex:1;min-width:0}.stp i{flex:none;width:25px;height:25px;border-radius:50%;background:var(--accent);color:var(--accent-text);font:700 .9rem/25px var(--serif);text-align:center}.stp .sub{padding-left:14px}.stp .sub i{width:21px;background:none;color:var(--ref)}
+.f2{border:1px solid var(--border);border-radius:14px;padding:8px 12px 9px;margin:7px 0;background:var(--qcard)}.fr{display:flex;flex-wrap:wrap;gap:6px 7px;align-items:flex-end}.fr div{display:flex;gap:7px;align-items:flex-end}.fr span{display:grid;gap:2px;justify-items:center}.fr small{font-size:.8rem;color:var(--text-muted)}.fr em{font-style:normal;padding-bottom:7px}.fr i{font-style:normal;font-weight:700;padding:5px 10px;border-radius:10px;border:2px solid #6db3ff;background:rgba(109,179,255,.13)}.fr .c1{border-color:#e0a92e;background:rgba(224,169,46,.15)}.fr .c2{border-color:#4fb878;background:rgba(79,184,120,.15)}.fr .c3{border-color:#c98adf;background:rgba(201,138,223,.15)}
+.fe{display:flex;align-items:center;gap:10px;margin-top:6px}.fe p{flex:1;min-width:0;margin:0;line-height:1.45}.fe small{display:block;color:var(--text-muted)}.fe .en b,.er .yes b+b,.tb b{color:var(--ref)}.fe .gsp{width:42px;height:42px;min-height:42px}
+.tbw{overflow-x:auto}.tb{width:100%;border-collapse:collapse}.tb th,.tb td{border:1px solid var(--border);padding:6px 5px;text-align:center;line-height:1.4}.tb th{color:var(--ref);font-size:.86rem;background:var(--qcard)}.tb td{font-size:.96rem}
+.er{border-radius:12px;border:2px solid var(--border);margin:7px 0;overflow:hidden}.er div{padding:7px 12px}.er .no{background:var(--no-bg)}.er .yes{background:var(--ok-bg)}.er p{margin:0;padding:7px 12px;font-size:.94rem;line-height:1.5}.tip{margin-top:16px}
+.gcm .set{max-height:100%;display:flex;flex-direction:column}.gcm .gcx{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch;margin:0 -6px;padding:0 6px 6px}.gcm .gst,.gcm .hd{flex:none}.gcm .gst{margin-top:10px;margin-bottom:0}
+.tb .nw{white-space:nowrap}
+.gpl{margin:10px 0 0}.seg i.did{background:var(--accent);opacity:.75}
+.fr div,.fr span{min-width:0;max-width:100%}.fr i{max-width:100%;overflow-wrap:anywhere;text-align:center}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 <meta name="theme-color" content="#241b45">
@@ -221,7 +250,7 @@ setTimeout(function(){var m=document.getElementById("ldm");if(m)m.textContent="�
 /* ===== 設定 ===== */
 const PER=10,HEARTS=3,LEVELS=[2000,3000,4000,5000],STAGES=10,GROUP=5,NEED=10;
 // 各級單字放在旁邊的 words-2000.js 等檔案，進入該級別才載入；清單由打包程式填入：{級別:{v:內容版本,total:總章數,ch:[各章關卡數]}}
-const FILES={"2000":{"v":"081bb779d8","total":20,"n":2000,"ch":[10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10]},"3000":{"v":"2d849724dd","total":12,"n":1170,"ch":[10,10,10,10,10,10,10,10,10,10,10,7]}};
+const FILES={"2000":{"v":"1447247098","total":20,"n":2000,"ch":[10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10,10]},"3000":{"v":"ddda851074","total":12,"n":1170,"ch":[10,10,10,10,10,10,10,10,10,10,10,7]},"4000":{"v":"5656953a81","total":10,"n":980,"ch":[10,10,10,10,10,10,10,10,10,8]},"5000":{"v":"8f93bb9ff0","total":11,"n":1080,"ch":[10,10,10,10,10,10,10,10,10,10,8]},"g":{"v":"4c5a21d74d","n":{"1":5,"2":5,"3":4,"4":3,"5":9,"6":6,"7":6}}};
 const SKINS=[["default","經典原版","#3a3468","#ff9ec2"],["parchment","羊皮書卷","#F5EFE6","#8A6508"],["sanctuary","書房夜幕","#141923","#D4AF37"],["olive","田園晨光","#F4F7F4","#3B7A57"],["galilee","海洋藍","#EEF4F8","#1F5A85"],["rose","玫瑰花園","#FBF3F1","#A8435E"],["starry","星空","#10141F","#7CB0FF"],["contrast","高對比清晰","#FFFFFF","#0B3D91"]];
 const LVN=["","陌生","印象","認得","熟悉","精熟"];
 const PHASES=[["基礎輸入","聽音辨形、聽音辨義、字義與詞性"],["結構內化","單字拆解、詞性變化、搭配、聽句捕字"],["綜合輸出","核心句型、文法判斷、整句盲聽"]];
@@ -243,7 +272,7 @@ const PAPER=`<svg class="staff" viewBox="0 0 340 74" aria-hidden="true" fill="no
 /* ===== 存檔（localStorage） ===== */
 const ls={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
 // 每位使用者各有一份進度：{users:[{id,name,stars,crown,miss,bank,custom,opt}],cur}
-const blank=()=>({stars:{},crown:{},miss:{},bank:{},custom:{},opt:{}});
+const blank=()=>({stars:{},crown:{},miss:{},bank:{},custom:{},opt:{},gs:{},gp:{},gm:{},gf:{},gw:{},g0:0}); // g 開頭是文法：g0 找起點的建議、gw 做過的進階前複習、gs 各主題星數、gp 通過的跳級測驗、gm 答錯的觀念、gf 收藏的公式卡
 const DEF={tlv:[1,2],tn:10,auto:true,plv:0,ord:"seq",rep:1,gap:1,mask:"all"};
 let root={users:[],cur:0},db=blank(),O={...DEF};
 const readLS=k=>{try{const d=JSON.parse(ls.get(k));return d&&typeof d==="object"?d:null}catch(e){return null}};
@@ -268,11 +297,12 @@ function addLevel(d){if(!d||!Array.isArray(d.chapters)||!LEVELS.includes(d.level
 // 還沒下載的級別先放只有章節與關卡編號的骨架，首頁的星星與進度條就能先顯示
 for(const l of LEVELS){const f=FILES[l];LIB[l]={level:l,total:f?.total||0,chapters:(f?.ch||[]).map((n,i)=>({chapterId:i+1,stages:Array.from({length:n},(_,j)=>({stageId:j+1,words:[]}))}))}}
 const LOADED=new Set(),LOADING={},STALE=new Set(),WEB=/^http/.test(location.protocol);
-const fileUrl=l=>`words-${l}.js${WEB?`?v=${FILES[l].v}`:""}`;
+const fileName=l=>l==="g"?"grammar.js":`words-${l}.js`;
+const fileUrl=l=>`${fileName(l)}${WEB?`?v=${FILES[l].v}`:""}`;
 // 用載入程式檔的方式帶入單字（不是讀取資料檔），電腦上直接點兩下開啟也能用
-function load(l){if(LOADED.has(l)||!FILES[l])return Promise.resolve();return LOADING[l]=LOADING[l]||loadFile(l,fileUrl(l)).catch(()=>loadFile(l,`words-${l}.js`)).catch(e=>{delete LOADING[l];throw e})} // 帶版本的網址失敗時，再試一次不帶版本的
+function load(l){if(LOADED.has(l)||!FILES[l])return Promise.resolve();return LOADING[l]=LOADING[l]||loadFile(l,fileUrl(l)).catch(()=>loadFile(l,fileName(l))).catch(e=>{delete LOADING[l];throw e})} // 帶版本的網址失敗時，再試一次不帶版本的
 function loadFile(l,url){return new Promise((ok,no)=>{const s=document.createElement("script");s.src=url;
-  s.onload=()=>{const d=window.EW_WORDS?.[l];if(!d||!addLevel(d.data)){s.onerror();return}delete window.EW_WORDS[l];s.remove();LOADED.add(l);if(d.v!==FILES[l].v)STALE.add(l);
+  s.onload=()=>{const d=window.EW_WORDS?.[l];if(!d||!(l==="g"?addGram:addLevel)(d.data)){s.onerror();return}delete window.EW_WORDS[l];s.remove();LOADED.add(l);if(d.v!==FILES[l].v)STALE.add(l);
     for(const i of Object.keys(db.custom))if(!isUser(i)&&IDX.get(i)?._lv===l){ORIG.delete(i);applyCustom(i)}
     swKeep();ok()};
   s.onerror=()=>{s.remove();no(new Error(l))};document.head.append(s)})}
@@ -333,7 +363,9 @@ function voiceFail(){const sm=document.getElementById("sm");if(sm)sm.textContent
 // 有兩種讀音的字，單獨唸時語音引擎可能唸錯（例如 live 唸成 /laɪv/），改用同音拼法朗讀；畫面文字不變
 const SAYAS={live:"liv",close:"cloze",use:"yews",read:"reed",lead:"leed",a:"uh",Excuse:"Excuse me","Ms.":"Miz",bow:"bough","a.m.":"A.M.","p.m.":"P.M.",PE:"P.E.",tear:"teer",tears:"teers"};
 const sayAs=(x,l)=>l!=="en"?x:Object.prototype.hasOwnProperty.call(SAYAS,x)?SAYAS[x]:x.replace(/\bMs\.(?= )/g,"Miz").replace(/\bbow\b/g,"bough").replace(/\bPE\b/g,"P.E.");
-const seqOf=w=>[{x:w.word,l:"en",k:"w"},{x:w.posZh,l:"zh",k:"p"},{x:w.sentence,l:"en",k:"s"}];
+/* 形容詞 learned 唸兩個音節，和動詞過去式不同 */
+const hwS=w=>w.word==="learned"?"lernid":w.word;
+const seqOf=w=>[{x:hwS(w),l:"en",k:"w"},{x:w.posZh,l:"zh",k:"p"},{x:w.sentence,l:"en",k:"s"}];
 
 /* ===== 干擾選項：編輯距離 + 字首 + 字長 ===== */
 function lev(a,b){let p=[...Array(b.length+1).keys()];for(let i=1;i<=a.length;i++){const c=[i];for(let j=1;j<=b.length;j++)c[j]=Math.min(p[j]+1,c[j-1]+1,p[j-1]+(a[i-1]!==b[j-1]));p=c}return p[b.length]}
@@ -373,10 +405,10 @@ const PN={...POS,"phr.":"片語","to V":"不定詞","V-ing":"動名詞／現在�
 const glossOf=(w,t,d)=>d.zh?{gp:d.pos,gn:PN[d.pos]||d.posZh||"",gz:d.zh,gi:d.ipa||"",gs:d.szh||""}:w.auto?t==="pattern"?{gp:"phr.",gn:"片語",gz:""}:hitOf({...w,sentence:d.answer})?{gp:w.pos,gn:w.posZh,gz:w.meaning,gi:d.answer.toLowerCase()===w.word.toLowerCase()?w.phonetic:""}:{}:{};
 const fill=(w,t,ask,d)=>d&&quiz(w,t,{ask,stem:d.prompt,gap:d.prompt,...glossOf(w,t,d),right:d.answer,wrong:d.distractors,note:d.note,en:true,hint:w.auto&&w.sentenceZh?`句意：${w.sentenceZh}`:"",say:[{x:d.prompt.replace("____",", blank, "),l:"en"}]});
 const TYPES={
- shape:["T1 聽音辨形",w=>quiz(w,"shape",{ask:"聽美語發音，選出正確的拼字",listen:true,say:[{x:w.word,l:"en"}],right:w.word,wrong:spellings(w),en:true})],
- sound:["T2 聽音辨義",w=>quiz(w,"sound",{ask:"聽美語發音，選出正確的意思",listen:true,say:[{x:w.word,l:"en"}],right:w.meaning,wrong:meanings(w)})],
+ shape:["T1 聽音辨形",w=>quiz(w,"shape",{ask:"聽美語發音，選出正確的拼字",listen:true,say:[{x:hwS(w),l:"en"}],right:w.word,wrong:spellings(w),en:true})],
+ sound:["T2 聽音辨義",w=>quiz(w,"sound",{ask:"聽美語發音，選出正確的意思",listen:true,say:[{x:hwS(w),l:"en"}],right:w.meaning,wrong:meanings(w)})],
  mean:["T5 字義與詞性",w=>{const S=pool(w._lv).filter(x=>x.pos===w.pos&&x.id!==w.id&&x.meaning!==w.meaning),far=S.filter(x=>!kin(w.meaning,x.meaning)),same=(far.length>=3?far:S).map(x=>x.word),tag=`${w.pos} ${w.posZh}`,p=samePos(w)?w.pos+" ":"";
-   return Math.random()<.5?quiz(w,"mean",{ask:"這個單字是什麼意思？",stem:w.word,tag,big:true,enStem:true,say:[{x:w.word,l:"en"}],right:p+w.meaning,wrong:meanings(w).map(m=>p+m)})
+   return Math.random()<.5?quiz(w,"mean",{ask:"這個單字是什麼意思？",stem:w.word,tag,big:true,enStem:true,say:[{x:hwS(w),l:"en"}],right:p+w.meaning,wrong:meanings(w).map(m=>p+m)})
    :quiz(w,"mean",{ask:"選出符合意思與詞性的英文單字",stem:w.meaning,tag,big:true,say:[{x:w.meaning,l:"zh"}],right:w.word,wrong:same.length>=3?near(w.word,same):[...(w.similar||[]),...near(w.word,pool(w._lv).map(x=>x.word))],en:true})}],
  parts:["T6 單字拆解",w=>{const S=pieces(w),C=S.map((x,i)=>i).filter(i=>S[i].length>1);if(S.length<2||!C.length)return null;const i=mix(C)[0];
    return quiz(w,"parts",{ask:"選出缺少的音節字塊",stem:w.meaning,tag:`${w.pos} ${w.posZh}`,parts:S,hole:i,say:[{x:w.meaning,l:"zh"}],right:S[i],wrong:chunks(w,S[i]),note:`${S.join(" - ")} → ${w.word}`,en:true})}],
@@ -458,15 +490,15 @@ function lvStat(l){let n=0,ok=0,st=0,kr=0;for(const c of LIB[l]?.chapters||[])fo
 const BOOK='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linejoin="round" aria-hidden="true"><path d="M24 13c-4-4-11-4-17-3v27c6-1 13-1 17 3 4-4 11-4 17-3V10c-6-1-13-1-17 3zM24 13v27"/></svg>';
 const lvCounts=()=>`<div class="lvs">${[1,2,3,4,5].map(l=>`<span>Lv.${l}<b>${count(l)}</b></span>`).join("")}</div>`;
 const RV='<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.800" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 24a16 16 0 1 1-5-11.500M36 5v8h-8"/><path d="m18 24 5 5 8-10"/></svg>';
-// 首頁：單字｜文法 兩個分頁，版面相同；文法內容尚未製作，按鈕先停用
-const BUILD="建置中",GRAM=["詞類","時態","句型","子句"];
+// 首頁：單字｜文法 兩個分頁；文法的內容由 gram.js 的 gHome 產生
+const BUILD="建置中";
 const NUM=n=>n.toLocaleString("en-US"),wordsOf=l=>{const n=FILES[l]?.n||0,p=LEVELS.filter(x=>x<l).reduce((a,x)=>a+(FILES[x]?.n||0),0);return p?`新單字 ${NUM(n)} 個・累計 ${NUM(p+n)}`:`單字 ${NUM(n)} 個`};
 function home(d){g=null;if(d?.t){O.tab=d.t;save()}const G=O.tab==="gram",B=banked().length,M=missed().length;
   const row=(n,p,st,at,sub="")=>`<button ${at}><span class="nm4">${n}</span><span class="bar"><i style="width:${p}%"></i></span><span class="st">${st}</span>${sub?`<span class="cu">${sub}</span>`:""}</button>`,tile=(ic,n,sub,at)=>`<button ${at}>${ic}<b>${n}</b><span class="mu">${sub}</span></button>`;
-  show(`<div class="hm"><div class="ht"><span>${esc(me().name)} 的挑戰</span><button class="ic" data-do="settings" aria-label="設定">⚙</button></div><h1>英文學習旅程</h1>
+  show(`<div class="hm ${G?"gm":""}"><div class="ht"><span>${esc(me().name)} 的挑戰</span><button class="ic" data-do="settings" aria-label="設定">⚙</button></div><h1>英文學習旅程</h1>
 <div class="seg2" role="group" aria-label="學習內容">${[["word","單字"],["gram","文法"]].map(([k,n])=>`<button data-do="home" data-t="${k}" class="${(k==="gram")===G?"on":""}" aria-pressed="${(k==="gram")===G}">${n}</button>`).join("")}</div>
-<div class="hl4">${G?GRAM.map(n=>row(`<b>${n}</b>`,0,BUILD,"disabled")).join(""):LEVELS.map(l=>{const t=lvStat(l);return t.n?row(`<b>${l}</b> 單`,t.n?t.st/t.n/3*100:0,`★ ${t.st}`,`data-do="level" data-n="${l}" aria-label="${l} 單，${wordsOf(l)}，${t.st} / ${t.n*3} 顆星"`,wordsOf(l)):row(`<b>${l}</b> 單`,0,BUILD,"disabled")}).join("")}</div>
-<div class="h2">${G?tile(RV,"錯題複習",BUILD,"disabled")+tile(BOOK,"文法筆記",BUILD,"disabled"):tile(RV,"錯題複習",M?`${M} 字`:"沒有錯題",`data-do="review" ${M?"":"disabled"}`)+tile(BOOK,"個人單字庫",`${B} 字`,'data-do="bank"')}</div></div>`,"home");if(d?.t)$(".seg2 .on").focus({preventScroll:true})}
+${G?gHome(tile):`<div class="hl4">${LEVELS.map(l=>{const t=lvStat(l);return t.n?row(`<b>${l}</b> 單`,t.n?t.st/t.n/3*100:0,`★ ${t.st}`,`data-do="level" data-n="${l}" aria-label="${l} 單，${wordsOf(l)}，${t.st} / ${t.n*3} 顆星"`,wordsOf(l)):row(`<b>${l}</b> 單`,0,BUILD,"disabled")}).join("")}</div>
+<div class="h2">${tile(RV,"錯題複習",M?`${M} 字`:"沒有錯題",`data-do="review" ${M?"":"disabled"}`)+tile(BOOK,"個人單字庫",`${B} 字`,'data-do="bank"')}</div>`}</div>`,"home");if(d?.t)$(".seg2 .on").focus({preventScroll:true})}
 // 前後級別互通：同一份進度，按了就到那一級卡關的章
 function links(){const i=LEVELS.indexOf(lv),near=[[LEVELS[i-1],l=>`‹ 複習 ${l} 單`],[LEVELS[i+1],l=>`接續 ${l} 單 ›`]].filter(([l])=>l&&FILES[l]);if(!near.length)return "";
   return `<div class="lks">${near.map(([l,t])=>{const s=lvStat(l),o=OFF(l);return `<button data-do="level" data-n="${l}"><b>${t(l)}</b><span>第 ${o+1}–${o+LIB[l].chapters.length} 章　★ ${s.st} / ${s.n*3}</span></button>`}).join("")}</div>`}
@@ -550,7 +582,7 @@ const gapInfo=(q,w)=>`<div class="info" data-w="${esc(w.id)}"><div class="w1"><b
 <div class="sen"><div><p class="en hl" data-hl="s">${esc(q.gap).replace("____",()=>`<mark>${esc(q.right)}</mark>`)}</p>${q.gs||w.auto&&q.hint?`<p class="mu">${esc(q.gs||w.sentenceZh)}</p>`:""}</div><button class="sp1" data-do="gsay" data-k="s" aria-label="朗讀完整句子">${SPK}</button></div>
 <button class="full" data-do="gsay">▶ 依序完整朗讀</button>
 <div class="base"><p><span class="mu">本題單字</span>　<b class="en hl" data-hl="b">${esc(w.word)}</b>　<span class="ph mu" lang="en">${esc(kk(w.phonetic))}</span></p><p>${esc(w.pos)} ${esc(w.posZh)}　${esc(w.meaning)}</p><button class="sp1" data-do="gsay" data-k="b" aria-label="朗讀 ${esc(w.word)}">${SPK}</button></div>${fam(w)}<div class="keep">${keepRow(w.id)}</div></div>`;
-function gsay(d){const q=g.q[g.k],A={w:{x:q.right,l:"en",k:"w"},s:{x:fullOf(q),l:"en",k:"s"},b:{x:IDX.get(q.id).word,l:"en",k:"b"}};speak(d.k?[A[d.k]]:[A.w,...(q.gn?[{x:q.gn.split("／")[0],l:"zh",k:"p"}]:[]),A.s])}
+function gsay(d){const q=g.q[g.k],A={w:{x:q.right,l:"en",k:"w"},s:{x:fullOf(q),l:"en",k:"s"},b:{x:hwS(IDX.get(q.id)),l:"en",k:"b"}};speak(d.k?[A[d.k]]:[A.w,...(q.gn?[{x:q.gn.split("／")[0],l:"zh",k:"p"}]:[]),A.s])}
 const lvBtns=(id,act="setlv")=>`<div class="lvp" role="group" aria-label="單字庫等級">${[1,2,3,4,5].map(l=>`<button data-do="${act}" data-l="${l}" class="${db.bank[id]?.lv===l?"on":""}" aria-pressed="${db.bank[id]?.lv===l}">Lv.${l}<small>${LVN[l]}</small></button>`).join("")}</div>`;
 const keepRow=id=>db.bank[id]?`<p class="lb">已在個人單字庫 Lv.${db.bank[id].lv}（${LVN[db.bank[id].lv]}），點選可調整</p>${lvBtns(id)}${view==="bank"?"":'<button class="full rm" data-do="unkeep">從單字庫移除</button>'}`:`<button class="full" data-do="keep">＋ 存入個人單字庫</button>`;
 const idOf=b=>b.closest("[data-w]").dataset.w;
@@ -590,7 +622,7 @@ function bank(){g=null;show(head("個人單字庫","home")+`<button class="full"
 function drawBank(){if(!banked().length)return bank();const k=F.q.trim().toLowerCase(),L=listOf(F.lv).map(i=>IDX.get(i)).filter(w=>!k||(w.word+w.meaning+w.sentence+w.sentenceZh).toLowerCase().includes(k));F.R=L.map(w=>w.id);$("#bv").disabled=!L.length;
   $("#bs").innerHTML=`<div class="sum six" role="group" aria-label="依等級篩選">${[0,1,2,3,4,5].map(l=>`<button data-do="blv" data-l="${l}" class="${F.lv===l?"on":""}" aria-pressed="${F.lv===l}">${l?"Lv."+l:"全部"}<b>${l?count(l):banked().length}</b>${l?LVN[l]:"單字"}</button>`).join("")}</div>`;
   $("#bl").innerHTML=L.slice(0,F.max).map(w=>{const op=F.open===w.id;return `<div class="it-r"><button class="it-h" data-do="brow" data-id="${esc(w.id)}" aria-expanded="${op}"><span>Lv.${db.bank[w.id].lv}</span><span><b class="en">${esc(w.word)}</b><small>${esc(w.pos)} ${esc(w.meaning)}${isUser(w.id)?"　自訂":""}</small></span></button>${op?`<div style="padding:0 8px 8px">${info(w)}<div class="row"><button data-do="edit" data-id="${esc(w.id)}">編輯內容</button><button data-do="del" data-id="${esc(w.id)}">移除單字</button></div></div>`:""}</div>`}).join("")+(L.length>F.max?`<button class="full" data-do="bmore">顯示更多（還有 ${L.length-F.max} 個）</button>`:"")||'<p class="c" style="margin:30px 0">沒有符合條件的單字。</p>'}
-let toT;function toast(m,undo){document.querySelector(".toast")?.remove();clearTimeout(toT);const o=document.createElement("div");o.className="toast"+(view==="quiz"?" up":"");o.setAttribute("role","status");o.textContent=m;if(undo){const b=document.createElement("button");b.textContent="復原";b.onclick=()=>{o.remove();undo()};o.append(b)}document.body.append(o);toT=setTimeout(()=>o.remove(),undo?6000:2000)}
+let toT;function toast(m,undo){document.querySelector(".toast")?.remove();clearTimeout(toT);const o=document.createElement("div");o.className="toast"+(view==="quiz"||view==="gquiz"?" up":"");o.setAttribute("role","status");o.textContent=m;if(undo){const b=document.createElement("button");b.textContent="復原";b.onclick=()=>{o.remove();undo()};o.append(b)}document.body.append(o);toT=setTimeout(()=>o.remove(),undo?6000:2000)}
 const optRow=(n,k,L)=>`<div class="opt" role="group" aria-label="${n}"><span>${n}</span><div>${L.map(([v,t])=>`<button data-do="opt" data-k="${k}" data-v="${v}" class="${String(O[k])===String(v)?"on":""}" aria-pressed="${String(O[k])===String(v)}">${t}</button>`).join("")}</div></div>`;
 
 /* ===== 手動新增單字與三層自動補全 ===== */
@@ -695,7 +727,7 @@ function again(){const W=g.ids.filter(i=>IDX.has(i)&&db.bank[i]).map(i=>IDX.get(
 /* ===== 語音隨身聽 ===== */
 // 朗讀順序：單字 → 詞性 → 中文意思 → 英文句子 → 中文句子；「隱藏中文」時不唸中文意思與句子，免得洩漏答案
 const zhSay=x=>String(x||"").replace(/……/g,"").replace(/[（）()；;、]/g,"，").replace(/，+/g,"，").replace(/^，|，$/g,"");
-const walkSeq=w=>{const z=O.mask!=="zh";return [{x:w.word,l:"en",k:"w"},{x:w.posZh,l:"zh",k:"p"},z&&{x:zhSay(w.meaning),l:"zh",k:"m"},{x:w.sentence,l:"en",k:"s"},z&&{x:w.sentenceZh,l:"zh",k:"z"}].filter(i=>i&&i.x)};
+const walkSeq=w=>{const z=O.mask!=="zh";return [{x:hwS(w),l:"en",k:"w"},{x:w.posZh,l:"zh",k:"p"},z&&{x:zhSay(w.meaning),l:"zh",k:"m"},{x:w.sentence,l:"en",k:"s"},z&&{x:w.sentenceZh,l:"zh",k:"z"}].filter(i=>i&&i.x)};
 let P=null,SRC=null;
 const srcName=()=>[B.cat&&(B.th||B.cat),B.pos&&(POS[B.pos]||B.pos),B.ch&&chN(+B.ch)+(B.sg?` 第 ${B.sg} 關`:""),B.own&&STAT.find(x=>x[0]===B.own)[1],B.q.trim()&&`搜尋「${B.q.trim()}」`].filter(Boolean).join("・​")||"全部單字";
 const plist=()=>SRC?[...SRC.ids]:listOf(O.plv);
@@ -757,12 +789,152 @@ async function refresh(b,m){b.disabled=true;m.textContent="檢查中…";let sam
 // 通知 sw.js 保留本頁與已載入的單字檔；版本對不上的（剛上傳、還沒生效）不保留
 function swKeep(){navigator.serviceWorker?.getRegistration().then(r=>r&&navigator.serviceWorker.ready).then(r=>r?.active?.postMessage({page:location.pathname,keep:[...LOADED].filter(l=>!STALE.has(l)).map(fileUrl),drop:[...STALE].map(fileUrl)})).catch(()=>{})}
 
+/* ===== 文法：7 個 Level，每個主題一張公式卡、三顆星（每星 10 題）。題庫在 grammar.js，進入時才載入 ===== */
+// 各 Level 的名稱與預定主題數；FILES.g.n 是已完成的主題數 {Level:數量}
+const GLV=[["句子骨架",5],["名詞與修飾語",5],["時態與語氣",4],["介系詞與連接詞",3],["長句入門",9],["進階動詞與語氣",6],["長難句與修辭",6]];
+const GZONE=[["零基礎啟航","國小高年級～國一",1,2],["國中會考","國一～國三",3,5],["高中學測","高一～高三",6,7]];
+const GSTAR=[["認識規則","公式卡和兩段提示"],["靈活變化","只有第一段提示"],["獨立作答","沒有提示"]];
+let GT=[],Q=null,gl=1,GC={q:"",fav:false};
+const addGram=d=>{if(!Array.isArray(d?.topics))return false;GT=d.topics;return true};
+const gTop=id=>GT.find(t=>t.id===id),gLv=id=>+id.split("-")[0],gN=l=>FILES.g?.n?.[l]||0,gIds=l=>Array.from({length:gN(l)},(_,i)=>`${l}-${i+1}`),gSt=id=>db.gs[id]||0;
+const gStat=l=>{const I=gIds(l),st=I.reduce((a,i)=>a+gSt(i),0);return {n:I.length,st,all:I.length>0&&I.every(i=>gSt(i)===3),ok:I.length>0&&(!!db.gp[l]||I.every(gSt))}};
+const gBuilt=()=>GLV.map((_,i)=>i+1).filter(gN);
+const gNext=l=>gIds(l).find(i=>!gSt(i))||gIds(l).find(i=>gSt(i)<3); // 先把每個主題拿到 1 星，再補滿 3 星
+const gNow=()=>gBuilt().find(l=>l>=(db.g0||0)&&!gStat(l).ok)||gBuilt().find(l=>!gStat(l).ok)||gBuilt().find(l=>!gStat(l).all)||0;
+const gMiss=()=>Object.keys(db.gm).filter(k=>db.gm[k]>0&&gN(gLv(k)));
+const b2=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>"),zhq=s=>/[\u3400-\u9fff]/.test(s);
+const CHK=svg('<path d="m5 12.500 5 5L19.500 7"/>'),FAV=x=>`<svg viewBox="0 0 24 24" fill="${x?"currentColor":"none"}" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3.500 2.600 5.400 5.900.8-4.300 4.100 1.100 5.900L12 16.800l-5.300 2.900 1.100-5.900L3.500 9.700l5.900-.8z"/></svg>`;
+
+// 文法首頁（首頁的「文法」分頁）
+function gHome(tile){const now=gNow(),n=gMiss().length;
+  return `<button class="full lb2 gpl" data-do="gplace"><b>${db.g0?"重新找起點":"不知道從哪開始？"}</b><span class="mu">${db.g0?`上次建議從 Level ${db.g0} 開始`:"做最多 15 題，找出適合的起點"}</span></button>`+GZONE.map(([z,sub,a,b])=>`<div class="gz"><b>${z}</b><span>${sub}</span></div><div class="gl">${GLV.slice(a-1,b).map(([t,m],i)=>{const l=a+i,s=gStat(l);
+    return s.n?`<button data-do="glevel" data-n="${l}" class="${s.all?"ace":s.ok?"dn":""} ${l===now?"now":""}" aria-label="Level ${l} ${t}，${s.all?"精熟，":s.ok?"已通過，":""}${s.st} / ${s.n*3} 顆星"><span class="n">${s.all?CROWN:s.ok?CHK:l}</span><span class="t"><b>${t}</b><small>Level ${l}　${s.n} 個主題</small></span><span class="s">${s.all||s.ok?`<small>${s.all?"精熟":"已通過"}</small>`:""}★ ${s.st} / ${s.n*3}</span></button>`
+    :`<button disabled><span class="n">${l}</span><span class="t"><b>${t}</b><small>Level ${l}　${m} 個主題</small></span><span class="s">${BUILD}</span></button>`}).join("")}</div>`).join("")
+  +`<div class="h2">${tile(RV,"錯題複習",n?`${n} 個觀念`:"沒有錯題",`data-do="greview" ${n?"":"disabled"}`)}${tile(BOOK,"公式卡總覽",`${gBuilt().reduce((a,l)=>a+gN(l),0)} 張`,'data-do="gcards"')}</div>`}
+
+// Level 頁：主題列表，全部開放，黃色按鈕帶路
+function gLevel(l){Q=null;gl=l;const s=gStat(l),nx=gNext(l),up=gN(l+1)?l+1:0,T=nx&&gTop(nx);
+  const go=nx?`<button class="${s.ok&&up?"":"main go"} full" data-do="gplay" data-t="${nx}" data-p="${gSt(nx)}">${gSt(nx)?"繼續":"開始"}　${nx} ${esc(T.t)}<small>第 ${gSt(nx)+1} 星：${GSTAR[gSt(nx)][1]}</small></button>`:"";
+  show(`<div class="hd"><button data-do="home">‹ 返回首頁</button><h2>Level ${l}</h2><span class="sp" style="width:92px"></span></div><p class="c gsub">${GLV[l-1][0]}　<span class="mu">★ ${s.st} / ${s.n*3}</span>${s.all?'　<b class="acet">精熟</b>':s.ok?'　<b class="okt">已通過</b>':""}</p>
+${s.ok&&up?`<button class="main full go" data-do="glevel" data-n="${up}">前往 Level ${up}<small>${GLV[up-1][0]}</small></button>`:""}${gWarmOn(l)?`<button class="full lb2" data-do="gwarm" data-n="${l}"><b>先複習 Level ${l-1}</b><span class="mu">3 題暖身，不扣心</span></button>`:""}${go||(up?"":'<p class="un c">這個 Level 的星星全部拿滿了！</p>')}
+<div class="gl gts">${gIds(l).map(i=>{const t=gTop(i),k=gSt(i);return `<button data-do="gtopic" data-t="${i}" class="${k===3?"ace":k?"dn":""} ${i===nx?"now":""}" aria-label="${i} ${esc(t.t)}，${k} 顆星"><span class="n">${i}</span><span class="t"><b>${esc(t.t)}</b><small class="en">${esc(t.e)}</small></span><span class="s" aria-hidden="true">${star(k)}</span></button>`}).join("")}</div>
+${db.gp[l]?'<p class="mu c">跳級測驗已通過</p>':`<button class="full lb2" data-do="gtest" data-n="${l}"><b>都會了？挑戰跳級測驗</b><span class="mu">10 題全對，這個 Level 直接通過</span></button>`}
+<p class="mu c">每次 3 顆心，答對 8 題以上點亮一顆星。<br>1 顆星算通過，3 顆星是精熟。主題可以自由選。</p>`,"glevel")}
+
+/* 公式卡 */
+const gSay=s=>`<button class="gsp" data-say="${esc(s.replace(/\*\*/g,""))}" aria-label="朗讀例句">${SPK}</button>`;
+function gSteps(L){let n=0;return L.map(x=>x[0]===">"?`<div class="sub"><i>▸</i><span>${b2(x.slice(1))}</span></div>`:`<div><i>${++n}</i><span>${b2(x)}</span></div>`).join("")}
+const gCard=t=>`<p class="gr">${b2(t.r)}</p><h3>怎麼判斷</h3><div class="stp">${gSteps(t.j)}</div><h3>公式</h3>${t.f.map(([r,e,z])=>`<div class="f2"><div class="fr">${r.map(([a,x],i)=>`<div>${i?"<em>+</em>":""}<span><small>${esc(a)}</small><i class="en c${i%4}">${esc(x)}</i></span></div>`).join("")}</div><div class="fe"><p><span class="en">${b2(e)}</span><small>${esc(z)}</small></p>${gSay(e)}</div></div>`).join("")}
+${t.tb.map(b=>`<h3>${esc(b.t)}</h3><div class="tbw"><table class="tb">${b.r.map((r,i)=>`<tr>${r.map(x=>i?`<td class="${zhq(x)?x.length<5?"nw":"":"en"}">${b2(x)}</td>`:`<th scope="col">${esc(x).replace(/~/g,"<br>")}</th>`).join("")}</tr>`).join("")}</table></div>`).join("")}
+<h3>常見錯誤</h3>${t.x.map(([x,o,w])=>`<div class="er"><div class="en no"><b>✗</b> ${esc(x)}</div><div class="en yes"><b>✓</b> ${b2(o)}</div><p>${b2(w)}</p></div>`).join("")}<div class="hx tip"><b>記法</b>　${b2(t.m)}</div>`;
+function gShow(id,btn){const t=gTop(id),o=modal(t.t,`<div class="gcx"><div class="gfr"><small class="mu">${id}　公式卡</small><button class="gfv ${db.gf[id]?"on":""}" aria-pressed="${!!db.gf[id]}">${FAV(db.gf[id])}<span>${db.gf[id]?"已收藏":"收藏"}</span></button></div>${gCard(t)}<p id="sm" class="mu c" role="status"></p></div>${btn}`);
+  hush();o.classList.add("gcm");o.querySelectorAll("[data-say]").forEach(b=>b.onclick=()=>speak([{x:b.dataset.say,l:"en"}]));
+  const f=o.querySelector(".gfv");f.onclick=()=>{if(db.gf[id])delete db.gf[id];else db.gf[id]=1;save();const x=!!db.gf[id];f.className="gfv"+(x?" on":"");f.setAttribute("aria-pressed",x);f.innerHTML=FAV(x)+`<span>${x?"已收藏":"收藏"}</span>`;if(view==="gcards")drawCards()}}
+function gTopic(id){const k=gSt(id),t=gTop(id);if(!k)return gPlay(id,0);
+  modal(t.t,`<p class="c" style="font-size:1.5rem;color:var(--accent)">${star(k)}</p>${GSTAR.map(([a,b],i)=>`<button class="phase ${i===k?"main":""}" data-do="gplay" data-t="${id}" data-p="${i}" ${i<=k?"":"disabled"}><span>${star(i+1)}</span><span><b>${a}${i<k?"（再練一次）":""}</b><small>${i<=k?b:"拿到前一顆星後開放"}</small></span></button>`).join("")}<button class="full" data-do="gcard" data-t="${id}">看公式卡</button>`)}
+function gCards(){Q=null;show(head("公式卡總覽","home")+`<input id="gq" type="search" class="full" style="width:100%;margin:0 0 8px" placeholder="搜尋文法，例如 be 動詞、問句" aria-label="搜尋公式卡" autocomplete="off" value="${esc(GC.q)}"><div class="seg2 gf2" role="group" aria-label="範圍">${[["","全部"],["1","收藏"]].map(([v,n])=>`<button data-do="gfav" data-v="${v}" class="${GC.fav===!!v?"on":""}" aria-pressed="${GC.fav===!!v}">${n}</button>`).join("")}</div><div id="gcl"></div>`,"gcards");
+  $("#gq").oninput=e=>{GC.q=e.target.value;drawCards()};drawCards()}
+function drawCards(){const k=GC.q.trim().toLowerCase(),L=GT.filter(t=>(!GC.fav||db.gf[t.id])&&(!k||JSON.stringify([t.id,t.t,t.e,t.r,t.j,t.f,t.tb,t.m,Object.values(t.k)]).replace(/\*\*/g,"").toLowerCase().includes(k)));
+  $("#gcl").innerHTML=uniq(L.map(t=>gLv(t.id))).map(l=>`<div class="gz"><b>Level ${l}</b><span>${GLV[l-1][0]}</span></div><div class="gl">${L.filter(t=>gLv(t.id)===l).map(t=>`<button data-do="gcard" data-t="${t.id}"><span class="n">${t.id}</span><span class="t"><b>${esc(t.t)}</b><small class="en">${esc(t.e)}</small></span>${db.gf[t.id]?`<span class="s fv">${FAV(1)}</span>`:""}</button>`).join("")}</div>`).join("")||`<p class="c mu" style="margin:36px 0">${GC.fav&&!k?"還沒有收藏。打開公式卡，按右上角的「收藏」。":"找不到符合的公式卡"}</p>`}
+
+/* 出題：q = 題目資料 + 主題編號 t、題號 n */
+const PROPER=/^(I|Tom|Amy|Taipei|Taiwan|Sunday|English|TV)$/;
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1),low=s=>PROPER.test(s.split(" ")[0].replace(/[^A-Za-z]/g,""))?s:s.charAt(0).toLowerCase()+s.slice(1);
+const plain=s=>s.toLowerCase().replace(/[^a-z' ]/g,"").replace(/\s+/g," ").trim();
+function gMake(t,n){const x=t.q[n],q={...x,t:t.id,n};
+  if(x.y==="O"){const W=x.s.replace(/[.?!]$/,"").split(" ").map((w,i)=>{w=w.replace(/_/g," ");return i?w:low(w)});let M;do M=mix(W.map((_,i)=>i));while(plain(M.map(i=>W[i]).join(" "))===plain(W.join(" ")));q.w=M.map(i=>W[i]);q.end=x.s.slice(-1);q.full=x.s.replace(/_/g," ")}
+  else if(x.y==="E")q.full=fixOf(x);
+  else{q.opts=mix(x.o);q.ans=q.opts.indexOf(x.o[0]);q.full=x.s.replace("____",x.o[0])}
+  return q}
+const fixOf=x=>{const s=x.p.map((v,i)=>i===x.e?x.r:v).join(" ");return cap(s)+(x.d||"")};
+const gEach=(id,p)=>{const t=gTop(id);return Array.from({length:PER},(_,i)=>gMake(t,p*PER+i))};
+// 同一個觀念、句子不同的題目；沒有其他題目時才重複
+function gAlt(key,used){const [id,k]=key.split(":"),t=gTop(id);if(!t)return null;const L=t.q.map((x,i)=>i).filter(i=>t.q[i].k===k),F=L.filter(i=>!used.has(id+"/"+i));return L.length?gMake(t,mix(F.length?F:L)[0]):null}
+const gGo=x=>{Q={k:0,log:[],...x};if(Q.q.length)gAsk()};
+const gPlay=(id,p)=>p?gGo({m:"star",t:id,p,q:gEach(id,p)}):gShow(id,`<button class="main full gst" data-do="gstart" data-t="${id}">我看懂了，開始作答</button>`);
+function gTest(l){const S=gIds(l).map(i=>mix(gTop(i).q.map((_,n)=>n).filter(n=>n>=PER)).map(n=>[i,n])),q=[];for(let k=0;q.length<PER;k++)for(const s of S)if(q.length<PER&&s[k])q.push(gMake(gTop(s[k][0]),s[k][1]));
+  gGo({m:"test",l,q:q.sort((a,b)=>"24EO".indexOf(a.y)-"24EO".indexOf(b.y))})}
+// 進入新的 Level 前，先複習上一個 Level 的 3 題：常答錯的觀念優先，不夠再隨機補
+const gWarmOn=l=>gN(l-1)&&!db.gw[l]&&!gStat(l).st&&gStat(l-1).st>0;
+function gWarm(l){const A=gIds(l-1).filter(gSt),K=uniq([...gMiss().filter(k=>gLv(k)===l-1).sort((a,b)=>db.gm[b]-db.gm[a]),...mix(A.flatMap(i=>Object.keys(gTop(i).k).map(k=>i+":"+k)))]).slice(0,3);gGo({m:"warm",l,q:K.map(k=>gAlt(k,new Set())).filter(Boolean)})}
+function gReview(){const used=new Set(),q=[],K=mix(gMiss()).sort((a,b)=>db.gm[b]-db.gm[a]);for(let r=0;r<PER&&q.length<PER;r++)for(const k of K)if(q.length<PER&&db.gm[k]>r){const x=gAlt(k,used);if(x){used.add(x.t+"/"+x.n);q.push(x)}}
+  if(q.length)gGo({m:"review",q})}
+function gFix(){const used=new Set(Q.q.map(x=>x.t+"/"+x.n)),q=[];Q.q.forEach((x,i)=>{if(Q.log[i]&&!Q.log[i].ok){const y=gAlt(x.t+":"+x.k,used);if(y){used.add(y.t+"/"+y.n);q.push(y)}}});gGo({m:"fix",t:Q.t,p:Q.p,q})}
+
+// 找起點：3 段各 5 題，每段答對 4 題以上才往下一段；不給提示、不扣心、不記錯題，做完才看結果
+const PLACE=[[1,1,1,2,2],[3,3,4,5,5],[6,6,6,7,7]];
+function gPlace(){gGo({m:"place",q:PLACE.flatMap(S=>{const used={};return S.map(l=>{const id=(used[l]=used[l]||mix(gIds(l))).pop(),t=gTop(id);return gMake(t,mix(t.q.map((_,i)=>i).filter(i=>i>=PER&&t.q[i].y==="4"))[0])})})})}
+function gPlaceStep(){if(Q.k%5<4){Q.k++;return gAsk()}const s=Q.k-4,W=Q.log.slice(s).filter(x=>x.ok).length;if(W>=4&&Q.k<Q.q.length-1){Q.k++;return gAsk()}
+  const bad=Q.q.slice(0,Q.k+1).filter((_,i)=>!Q.log[i].ok),top=W>=4,l=top?6:Math.min(...Q.q.slice(s,Q.k+1).filter((_,i)=>!Q.log[s+i].ok).map(q=>gLv(q.t)));db.g0=l;save();
+  show(`<div class="res"><p class="mu">找起點　做了 ${Q.k+1} 題，答對 ${Q.k+1-bad.length} 題</p><h1>${top?"程度很好！":`從 Level ${l} 開始`}</h1><p>${top?"基礎已經很穩，直接挑戰 Level 6 的跳級測驗吧。":`Level ${l}　${GLV[l-1][0]}`}</p><p class="mu">這只是建議，每個 Level 都可以自由選。</p></div>${top?`<button class="main full" data-do="gtest" data-n="6">挑戰 Level 6 跳級測驗</button><button class="full" data-do="glevel" data-n="6">看 Level 6 的主題</button>`:`<button class="main full" data-do="glevel" data-n="${l}">前往 Level ${l}</button>`}${bad.length?`<p class="mu c" style="margin:14px 0 4px">這次答錯的主題</p>${uniq(bad.map(q=>q.t)).map(i=>`<button class="full" data-do="gtopic" data-t="${i}">${i} ${esc(gTop(i).t)}</button>`).join("")}`:""}<button class="full" data-do="home">回到首頁</button>`,"result")}
+
+/* 作答 */
+const gMax=()=>Q.m==="star"?2-Q.p:Q.m==="test"||Q.m==="place"?0:1,gLost=()=>Q.log.filter(x=>x&&!x.ok).length,gHearts=()=>Q.m==="star";
+function gBar(){const left=Math.max(0,HEARTS-gLost());return `<div class="qb"><button data-do="gquit" aria-label="離開測驗">‹ 離開</button><div class="seg" role="img" aria-label="第 ${Q.k+1} 題，共 ${Q.q.length} 題">${Q.q.map((_,i)=>`<i class="${Q.log[i]?Q.m==="place"?"did":Q.log[i].ok?"ok":"no":i===Q.k?"cur":""}"></i>`).join("")}</div><span class="mu">${Q.k+1}/${Q.q.length}</span>${gHearts()?`<span class="hearts" role="img" aria-label="剩 ${left} 顆心">${Array.from({length:HEARTS},(_,i)=>HEART(i<left)).join("")}</span>`:""}</div>`}
+// 標亮線索：只標第一個符合的地方
+function gMark(s,h,on){if(!on||!h)return esc(s);const m=zhq(h)?{index:s.indexOf(h)}:new RegExp(`(^|[^A-Za-z])${h.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")}(?![A-Za-z])`).exec(s);if(!m||m.index<0)return esc(s);const i=m.index+(m[1]||"").length;return esc(s.slice(0,i))+`<mark class="k">${esc(h)}</mark>`+esc(s.slice(i+h.length))}
+const gLine=s=>s.replace(/ {2}(?=B:)/,"<br>");
+function gStem(q,v){const on=Q.h>0;
+  if(q.y==="O")return `<span class="ask">點字卡，排成正確的句子</span><div class="stem">${gMark(q.z,q.h,on)}</div>`;
+  if(q.y==="E")return `<span class="ask">這句有一個地方寫錯，把它點出來</span><p class="ezh">${esc(q.z)}</p>`;
+  const i=q.s.indexOf("____"),A=q.s.slice(0,i),Z=q.s.slice(i+4),a=gMark(A,q.h,on),z=a.includes("<mark")?esc(Z):gMark(Z,q.h,on);
+  return `<span class="ask">選出正確的用法</span><div class="stem en">${gLine(a+`<span class="gap">${v?esc(v):"&nbsp;"}</span>`+z)}</div>`}
+const gHints=q=>{const M=gMax();return M?`${Q.h>0?`<div class="hx"><b>線索</b>　${esc(q.c)}</div>`:""}${Q.h>1?`<div class="hx"><b>公式</b>　${esc(gTop(q.t).k[q.k])}</div>`:""}${Q.h<M?`<button class="hb" data-do="ghint">${Q.h?"再給多一點提示（2/2）":`需要提示嗎？${M>1?"（1/2）":""}`}</button>`:""}`:""};
+const tiles=q=>`<div class="wd sl" aria-label="排好的句子">${Q.o.map((i,k)=>`<button class="en" data-do="gback" data-i="${i}">${esc(k?q.w[i]:cap(q.w[i]))}</button>`).join("")||'<span class="mu">點下面的字卡</span>'}${Q.o.length===q.w.length?`<span class="en ed">${q.end}</span>`:""}</div><div class="wd">${q.w.map((w,i)=>`<button class="en ${Q.o.includes(i)?"u":""}" data-do="gput" data-i="${i}" ${Q.o.includes(i)?'disabled aria-hidden="true"':""}>${esc(w)}</button>`).join("")}</div>`;
+const segs=q=>`<div class="wd sg" role="group" aria-label="句子">${q.p.map((s,i)=>{const on=i===Q.sel;return `<button class="en ${on?"sel":""}" data-do="gans" data-i="${i}" aria-pressed="${on}">${gMark(s,q.h,Q.h>0)}</button>`}).join("")}</div>`;
+const gBody=q=>q.y==="O"?tiles(q):q.y==="E"?segs(q):q.opts.map((o,i)=>`<button class="op ${i===Q.sel?"sel":""}" data-do="gans" data-i="${i}" aria-pressed="${i===Q.sel}"><span class="en">${esc(o)}</span></button>`).join("");
+function gAsk(){Q.lock=false;Q.h=0;Q.sel=-1;Q.o=[];gDraw()}
+function gDraw(){const q=Q.q[Q.k],t=Q.m==="star"?`${Q.t}　${star(Q.p+1)}`:Q.m==="test"?`Level ${Q.l} 跳級測驗`:Q.m==="fix"?`${Q.t}　補強練習`:Q.m==="place"?`找起點　第 ${Math.floor(Q.k/5)+1} 段`:Q.m==="warm"?`Level ${Q.l-1} 複習`:"文法錯題複習";
+  show(`<div class="vbox qs gq">${gBar()}<div class="l2"><span>${t}</span>${Q.m==="star"&&!Q.p?`<button data-do="gpeek">公式卡</button>`:""}</div><div class="q" id="qt">${gStem(q)}</div><div id="gh" aria-live="polite">${gHints(q)}</div><div id="ops" role="group" aria-labelledby="qt"><div id="gb">${gBody(q)}</div><div id="fb" aria-live="polite"></div></div></div><div class="cf"><button id="cf" class="full" data-do="gsure" disabled>確認</button></div>`,"gquiz");app.classList.add("vw");gReady()}
+const gCan=()=>{const q=Q.q[Q.k];return q.y==="O"?Q.o.length===q.w.length:Q.sel>=0};
+function gReady(){const c=$("#cf"),on=gCan();c.disabled=!on;c.classList.toggle("main",on)}
+function gRedraw(){$("#gb").innerHTML=gBody(Q.q[Q.k]);gReady()}
+function gAnswer(){if(!Q||Q.lock||!gCan())return;Q.lock=true;Q.at=Date.now();hush();const q=Q.q[Q.k],t=gTop(q.t),K=q.t+":"+q.k,last=Q.k===Q.q.length-1;
+  const said=q.y==="O"?Q.o.map(i=>q.w[i]).join(" "):"",ok=q.y==="O"?[q.full,...(q.a||[])].some(s=>plain(s)===plain(said)):Q.sel===(q.y==="E"?q.e:q.ans);Q.log[Q.k]={ok};
+  if(Q.m==="place")return gPlaceStep();
+  if(!ok)db.gm[K]=(db.gm[K]||0)+1;else if(Q.m!=="star"&&Q.m!=="test"&&db.gm[K]&&!--db.gm[K])delete db.gm[K];
+  save();if(!ok)app.classList.add("hurt");$(".qb").outerHTML=gBar();$("#gh").innerHTML="";
+  if(q.y==="2"||q.y==="4"){$("#qt").innerHTML=gStem(q,q.o[0]);app.querySelectorAll(".op").forEach((b,j)=>{b.disabled=true;b.classList.remove("sel");b.removeAttribute("aria-pressed");if(j===q.ans){b.classList.add("ok");b.insertAdjacentHTML("beforeend","<em>✓ 正解</em>")}else if(j===Q.sel){b.classList.add("no");b.insertAdjacentHTML("beforeend","<em>✗ 你選的</em>")}})}
+  else if(q.y==="E")$("#gb").innerHTML=`<div class="wd sg">${q.p.map((s,i)=>`<button class="en ${i===q.e?"ok":i===Q.sel?"no":""}" disabled>${esc(s)}</button>`).join("")}</div><p class="ezr">${gRep(q)}</p>`;
+  else $("#gb").innerHTML=`<div class="wd sl ${ok?"ok":"no"}">${Q.o.map((i,k)=>`<button class="en" disabled>${esc(k?q.w[i]:cap(q.w[i]))}</button>`).join("")}<span class="en ed">${q.end}</span></div>`;
+  const left=HEARTS-gLost(),m=db.gm[K]||0;
+  $("#fb").innerHTML=`<div class="fb ${ok?"":"bad"}"><h2>${ok?"答對了！":!gHearts()?"答錯了":left<0?"答錯了":left?`答錯了，剩 ${left} 顆心`:`答錯了，心用完了${last?"":"，還可以繼續作答"}`}</h2><div class="gfs"><p class="en">${gLine(esc(ok&&q.y==="O"?cap(said)+q.end:q.full))}</p><button class="gsp" data-do="gsay2" aria-label="朗讀句子">${SPK}</button></div><p class="mu">${esc(q.z)}</p></div>
+<div class="hx"><b>線索</b>　${esc(q.c)}</div><div class="hx"><b>公式</b>　${esc(t.k[q.k])}</div>${m||Q.m==="review"||Q.m==="fix"?Q.m==="star"||Q.m==="test"?"":`<p class="mu c">${ok?m?`這個觀念再答對 ${m} 次，就會移出錯題`:"這個觀念已移出錯題":"這個觀念留在錯題複習"}</p>`:""}<button class="full" data-do="gpeek">看公式卡　${q.t} ${esc(t.t)}</button>${!ok&&t.b?.[q.k]&&gTop(t.b[q.k])?`<button class="full" data-do="gpeek" data-t="${t.b[q.k]}">相關基礎　${t.b[q.k]} ${esc(gTop(t.b[q.k]).t)}</button>`:""}<p id="vm" class="mu c" role="status"></p>`;
+  const cf=$("#cf"),box=$(".qs");cf.dataset.do="gnext";cf.textContent=last?"看結果":"下一題";cf.focus({preventScroll:true});
+  const A=box.getBoundingClientRect(),over=$("#fb").getBoundingClientRect().bottom-A.bottom;if(over>0)box.scrollTo({top:box.scrollTop+Math.min(over+8,$("#gb").getBoundingClientRect().top-A.top),behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})}
+const gRep=q=>`<s class="en">${esc(q.p[q.e])}</s> → <b class="en">${esc(q.r)}</b>`;
+function gStep(){if(!Q?.lock||Date.now()-Q.at<350)return;if(++Q.k<Q.q.length)return gAsk();gResult()}
+
+/* 結果 */
+function gResult(){const N=Q.q.length,r=Q.log.filter(x=>x?.ok).length,bad=N-r,id=Q.t;let h;
+  const back=l=>`<button class="full" data-do="glevel" data-n="${l}">回到主題列表</button>`;
+  // 下一步：下一顆星，或下一個主題
+  const nextB=main=>{const k=gSt(id),nx=gNext(gLv(id)),c=main?"main full":"full",up=gN(gLv(id)+1)?gLv(id)+1:0;return `${k<3?`<button class="${c}" data-do="gplay" data-t="${id}" data-p="${k}">挑戰第 ${k+1} 星：${GSTAR[k][0]}</button>`:""}${nx&&nx!==id?`<button class="${k<3?"full":c}" data-do="gplay" data-t="${nx}" data-p="${gSt(nx)}">下一個主題：${nx} ${esc(gTop(nx).t)}</button>`:!nx&&up?`<button class="${c}" data-do="glevel" data-n="${up}">前往 Level ${up}</button>`:""}`};
+  if(Q.m==="star"){const ok=bad<HEARTS,had=gSt(id),l=gLv(id),was=gStat(l).ok;if(ok){db.gs[id]=Math.max(had,Q.p+1);save()}const s=gStat(l),ti=`<p class="mu">${id} ${esc(gTop(id).t)}　第 ${Q.p+1} 星</p>`,fx=bad?`<button class="${ok?"main ":""}full" data-do="gfix">補強 ${bad} 題錯題<small>觀念相同，換一個句子再試</small></button>`:"";
+    h=ok?`<div class="res">${ti}${pops(gSt(id),"★")}<h1>${bad?"Great job!":"Perfect!"}</h1><p>答對 ${r} / ${N} 題，${had>Q.p?"複習完成":`點亮第 ${Q.p+1} 顆星`}</p>${s.all&&had<3?`<p class="un">Level ${l} 全部精熟！</p>`:s.ok&&!was?`<p class="un">Level ${l} 已通過！</p>`:""}</div>${fx}${nextB(!bad)}${back(l)}`
+    :`<div class="res bad" role="alert">${ti}<h1>Try again!</h1><p class="hearts big" role="img" aria-label="剩 0 顆心">${HEART(0).repeat(HEARTS)}</p><p>這次答對 ${r} 題，答對 ${PER-HEARTS+1} 題以上才能過關。</p></div><button class="main full" data-do="gplay" data-t="${id}" data-p="${Q.p}">再試一次</button>${fx}${back(l)}`}
+  else if(Q.m==="fix")h=`<div class="res"><p class="mu">${id} ${esc(gTop(id).t)}</p><h1>${bad?"補強結果":"補強完成！"}</h1><p class="score">${r} / ${N}</p><p>${bad?`還有 ${bad} 題不熟，已留在「錯題複習」`:"這次答錯的觀念都答對了"}</p></div>${gSt(id)>Q.p?nextB(true):`<button class="main full" data-do="gplay" data-t="${id}" data-p="${Q.p}">再挑戰第 ${Q.p+1} 星</button>`}${back(gLv(id))}`;
+  else if(Q.m==="warm"){db.gw[Q.l]=1;save();const nx=gNext(Q.l);h=`<div class="res"><p class="mu">Level ${Q.l-1} 複習</p><h1>${bad?"複習完成":"都還記得！"}</h1><p class="score">${r} / ${N}</p><p>${bad?"答錯的觀念已放進「錯題複習」":`可以開始 Level ${Q.l} 了`}</p></div><button class="main full" data-do="gplay" data-t="${nx}" data-p="0">開始　${nx} ${esc(gTop(nx).t)}</button>${back(Q.l)}`}
+  else if(Q.m==="test"){const ok=!bad,up=gN(Q.l+1)?Q.l+1:0,W=uniq(Q.q.filter((_,i)=>!Q.log[i].ok).map(q=>q.t));if(ok){db.gp[Q.l]=1;save()}
+    h=`<div class="res"><p class="mu">Level ${Q.l} 跳級測驗</p><h1>${ok?`Level ${Q.l} 已通過！`:"還差一點"}</h1><p class="score">${r} / ${N}</p><p>${ok?"10 題全對，這個 Level 你已經會了。":"先補強下面的主題，再回來挑戰。"}</p></div>${W.map((i,n)=>`<button class="full ${n?"":"main"}" data-do="gtopic" data-t="${i}">補強 ${i} ${esc(gTop(i).t)}</button>`).join("")}${ok&&up?`<button class="main full" data-do="glevel" data-n="${up}">前往 Level ${up}</button>`:""}${ok?"":`<button class="full" data-do="gtest" data-n="${Q.l}">再測一次</button>`}${back(Q.l)}`}
+  else{const n=gMiss().length;h=`<div class="res"><p class="mu">文法錯題複習</p><h1>${n?"複習結果":"錯題清空了！"}</h1><p class="score">${r} / ${N}</p><p>${n?`還有 ${n} 個觀念待複習`:"所有答錯的觀念都複習完了"}</p></div>${n?'<button class="main full" data-do="greview">再複習一次</button>':""}<button class="${n?"":"main "}full" data-do="home">回到首頁</button>`}
+  show(h,"result")}
+function gResume(s){if(!s?.q?.length||s.k>=s.q.length||!s.q.every(q=>gTop(q.t)?.q[q.n]&&gTop(q.t).k[q.k]))return home();Q=s;Q.log=Q.log.slice(0,Q.k);gl=gLv(Q.t||`${Q.l||1}-1`);gAsk()}
+const GDO={glevel:d=>gLevel(+d.n),gtopic:d=>gTopic(d.t),gplay:d=>{gl=gLv(d.t);gPlay(d.t,+d.p)},gstart:d=>{gl=gLv(d.t);gGo({m:"star",t:d.t,p:0,q:gEach(d.t,0)})},gtest:d=>gTest(+d.n),gwarm:d=>gWarm(+d.n),greview:()=>gMiss().length?gReview():home(),gcards:gCards,gfix:gFix,
+  gcard:d=>gShow(d.t,view==="gcards"?"":`<button class="main full gst" data-do="gplay2" data-t="${d.t}">開始練習</button>`),gplay2:d=>{gl=gLv(d.t);const k=Math.min(2,gSt(d.t));k?gPlay(d.t,k):GDO.gstart(d)},
+  gpeek:d=>gShow(d.t||(Q.lock?Q.q[Q.k].t:Q.t),'<button class="main full gst" data-do="gnone">回到題目</button>'),gnone:()=>hush(),gfav:d=>{GC.fav=!!d.v;gCards()},
+  ghint:()=>{const q=Q.q[Q.k];Q.h++;$("#gh").innerHTML=gHints(q);$("#qt").innerHTML=gStem(q);if(q.y==="E")gRedraw();$("#gh .hb")?.focus({preventScroll:true})},
+  gans:d=>{if(Q.lock)return;Q.sel=+d.i;app.querySelectorAll("[data-do=gans]").forEach(b=>{const on=b.dataset.i===String(d.i);b.classList.toggle("sel",on);b.setAttribute("aria-pressed",on)});gReady()},gput:d=>{if(!Q.lock&&!Q.o.includes(+d.i)){Q.o.push(+d.i);gRedraw()}},gback:d=>{if(!Q.lock){Q.o=Q.o.filter(i=>i!==+d.i);gRedraw()}},
+  gsure:gAnswer,gnext:gStep,gsay2:()=>{const q=Q.q[Q.k];speak([{x:q.full.replace(/\b[AB]: /g,""),l:"en"}])},gplace:gPlace,gquit:()=>Q.m==="review"||Q.m==="place"?home():gLevel(gl)};
+addEventListener("keydown",e=>{if(document.querySelector(".mask")||view!=="gquiz"||Q.lock)return;const q=Q.q[Q.k],i="1234".indexOf(e.key);if(i>=0&&e.key&&(q.opts||q.p||[]).length>i)return GDO.gans({i});const f=document.activeElement;if(e.key==="Enter"&&q.y!=="O"&&Q.sel>=0&&(!f||f===document.body||f.classList.contains("sel"))){e.preventDefault();gAnswer()}});
+
+
 /* ===== 事件 ===== */
-const DO={settings,again,login:()=>login(),pick,lib,lsub:d=>{B[d.k]=d.v;B.max=40;drawLib();app.querySelector(`[data-do=lsub][data-k=${d.k}].on`)?.focus({preventScroll:true})},lrow:d=>{hush();B.open=B.open===d.id?"":d.id;drawLib()},lmore:()=>{B.max+=40;drawLib()},goto:d=>{setCh(+d.c);stage(+d.n)},home,map,lview,bview,vmove:d=>vmove(+d.n),add,enrich,savew,restore,bank,testset,testgo,walk,lwalk,review:()=>missed().length?review():home(),next,words:d=>words(+d.n),
+const DO={...GDO,settings,again,login:()=>login(),pick,lib,lsub:d=>{B[d.k]=d.v;B.max=40;drawLib();app.querySelector(`[data-do=lsub][data-k=${d.k}].on`)?.focus({preventScroll:true})},lrow:d=>{hush();B.open=B.open===d.id?"":d.id;drawLib()},lmore:()=>{B.max+=40;drawLib()},goto:d=>{setCh(+d.c);stage(+d.n)},home,map,lview,bview,vmove:d=>vmove(+d.n),add,enrich,savew,restore,bank,testset,testgo,walk,lwalk,review:()=>missed().length?review():home(),next,words:d=>words(+d.n),
   level:d=>{lv=+d.n;openCh();L0();O.lv=lv;save();map()},chap:d=>{setCh(+d.n);map()},edit:d=>edit(IDX.get(d.id)),alv:d=>{addLv=+d.l;app.querySelectorAll("[data-do=alv]").forEach(b=>{const on=+b.dataset.l===addLv;b.className=on?"on":"";b.setAttribute("aria-pressed",on)})},
   stage:d=>stage(+d.n),play:d=>play(+d.n,+d.p),brawl:d=>brawl(+d.n),quit:()=>g.mode==="bank"?bank():g.mode==="review"?home():map(),
   ans:d=>choose(+d.i),sure:()=>answer(g.sel),osay:d=>speak([{x:g.q[g.k].opts[+d.i],l:"en"}]),hear:d=>hear(+d.r,!!d.fix),peek:(d,b)=>{const q=g.q[g.k];b.outerHTML=`<p class="c en" style="font-size:1.2rem">${esc(q.say[0].x)}</p>`},
-  gsay,one:(d,b)=>{const w=IDX.get(idOf(b));cardSpeak(b,[{x:w[d.k],l:"en",k:d.k==="word"?"w":"s"}])},seq:(d,b)=>cardSpeak(b,seqOf(IDX.get(idOf(b)))),
+  gsay,one:(d,b)=>{const w=IDX.get(idOf(b));cardSpeak(b,[{x:d.k==="word"?hwS(w):w[d.k],l:"en",k:d.k==="word"?"w":"s"}])},seq:(d,b)=>cardSpeak(b,seqOf(IDX.get(idOf(b)))),
   unkeep:(d,b)=>unkeep(idOf(b)),
   keep:(d,b)=>{const id=idOf(b);setlv(id,1)},
   setlv:(d,b)=>{const id=idOf(b);setlv(id,+d.l);if(view==="bank")drawBank()},
@@ -772,21 +944,21 @@ const DO={settings,again,login:()=>login(),pick,lib,lsub:d=>{B[d.k]=d.v;B.max=40
   tlv:d=>{const l=+d.l;O.tlv=O.tlv.includes(l)?O.tlv.filter(x=>x!==l):[...O.tlv,l];save();testset()},auto:()=>{O.auto=!O.auto;save();testset()},opt,
   wplay:()=>{if(P.on){pauseWalk();drawWalk()}else loop()},wmove:d=>wmove(+d.n),wlv:d=>wlv(+d.n),wdel,cyc,wtune:()=>{tune=!tune;redeck()}};
 // 需要單字資料的畫面：先確認檔案已載入，超過 0.2 秒才顯示下載中
-const WANT={level:d=>[+d.n],add:()=>LEVELS.filter(l=>FILES[l]),bank:mine,walk:mine,review:mine,testset:mine,seed:mine};let gate=0;
+const WANT={level:d=>[+d.n],add:()=>LEVELS.filter(l=>FILES[l]),bank:mine,walk:mine,review:mine,testset:mine,seed:mine,...Object.fromEntries(["glevel","greview","gcards","gplace"].map(k=>[k,()=>["g"]]))};let gate=0;
 function ready(L,f,back="home"){L=L.filter(l=>FILES[l]&&!LOADED.has(l));const me=++gate;if(!L.length)return f();
-  const t=setTimeout(()=>{if(me===gate)show(head(L.length>1?"下載單字":`${L[0]} 單`,back)+`<div class="ld part" role="status">${BOOK}<p>正在下載 ${L.join("、")} 單的單字…</p><span class="ldb"><i></i></span><p class="mu">第一次需要下載，之後會快很多</p></div>`,"load")},200);
-  Promise.all(L.map(load)).then(()=>{clearTimeout(t);if(me===gate)f()},()=>{clearTimeout(t);if(me!==gate)return;show(head("單字下載失敗",back)+`<p class="c" role="alert" style="margin:48px 0 14px">${WEB?"沒有下載成功，請確認網路後再試一次。":`找不到 ${L.map(l=>`words-${l}.js`).join("、")}。請把它和 index.html 放在同一個資料夾。`}</p><button class="main full" id="rt">再試一次</button>`,"load");$("#rt").onclick=()=>ready(L,f,back)})}
+  const t=setTimeout(()=>{if(me===gate)show(head(L[0]==="g"?"文法":L.length>1?"下載單字":`${L[0]} 單`,back)+`<div class="ld part" role="status">${BOOK}<p>正在下載${L[0]==="g"?"文法題庫":` ${L.join("、")} 單的單字`}…</p><span class="ldb"><i></i></span><p class="mu">第一次需要下載，之後會快很多</p></div>`,"load")},200);
+  Promise.all(L.map(load)).then(()=>{clearTimeout(t);if(me===gate)f()},()=>{clearTimeout(t);if(me!==gate)return;show(head("下載失敗",back)+`<p class="c" role="alert" style="margin:48px 0 14px">${WEB?"沒有下載成功，請確認網路後再試一次。":`找不到 ${L.map(l=>fileName(l)).join("、")}。請把它和 index.html 放在同一個資料夾。`}</p><button class="main full" id="rt">再試一次</button>`,"load");$("#rt").onclick=()=>ready(L,f,back)})}
 app.addEventListener("click",e=>{const b=e.target.closest("[data-do]");if(!b||b.disabled)return;const k=b.dataset.do,d=b.dataset,n=WANT[k];if(n)ready(n(d),()=>DO[k](d,b));else{gate++;DO[k](d,b)}});
 addEventListener("keydown",e=>{if(document.querySelector(".mask")||view!=="quiz"||g.lock)return;const i="1234".indexOf(e.key);if(i>=0&&e.key)return choose(i);const f=document.activeElement;if(e.key==="Enter"&&g.sel>=0&&(!f||f===document.body||f.classList.contains("sel"))){e.preventDefault();answer(g.sel)}});
 
 /* ===== 啟動（改版重新載入時接回作答進度） ===== */
-function start(s){loadUser();if(!me())return login();if(s?.g||s?.e||typeof s?.a==="string")return ready(uniq([...mine(),s.g?.lv,...(s.g?[]:LEVELS)]),()=>resume(s));home()}
+function start(s){loadUser();if(!me())return login();if(s?.q)return ready(["g"],()=>gResume(s.q));if(s?.g||s?.e||typeof s?.a==="string")return ready(uniq([...mine(),s.g?.lv,...(s.g?[]:LEVELS)]),()=>resume(s));home()}
 function resume(s){const G=s.g;if(G?.q?.length&&G.k<G.q.length&&G.q.every(q=>IDX.has(q.id)&&TYPES[q.t])&&(G.mode==="bank"||G.mode==="review"||stageOf(G.s,G.lv,G.ch)?.words.some(w=>w.id===G.q[0].id))){g=G;lv=G.lv||lv;ch=G.ch||ch;g.log=g.log.slice(0,g.k);return ask()}addLv=s?.l||1;if(s?.e)return edit(s.e);if(typeof s?.a==="string"){add({});$("#nw").value=s.a;return}home()}
 const hot=window.claude?.hot;
-hot?.snapshot?.(()=>view==="edit"?{e:readForm(),l:addLv}:view==="add"?{a:$("#nw")?.value||"",l:addLv}:view==="quiz"&&!(g.lock&&g.k===g.q.length-1)?{g:g.lock?{...g,k:g.k+1,lock:false}:g}:{});
+hot?.snapshot?.(()=>view==="gquiz"&&!(Q.lock&&Q.k===Q.q.length-1)?{q:Q.lock?{...Q,k:Q.k+1}:Q}:view==="edit"?{e:readForm(),l:addLv}:view==="add"?{a:$("#nw")?.value||"",l:addLv}:view==="quiz"&&!(g.lock&&g.k===g.q.length-1)?{g:g.lock?{...g,k:g.k+1,lock:false}:g}:{});
 hot?.ready?hot.ready(start):start(hot?.data);
 // 首頁顯示後，趁空檔先下載上次使用的級別，點進去就不用等
-setTimeout(()=>{if(me()&&!navigator.connection?.saveData)load(lv).catch(()=>{})},600);
+setTimeout(()=>{if(me()&&!navigator.connection?.saveData)load(O.tab==="gram"&&FILES.g?"g":lv).catch(()=>{})},600);
 // 只在正式網站上：把用過的檔案留在手機裡（sw.js），沒網路也能用；Claude 裡與本機開啟時不需要
 if(navigator.serviceWorker&&location.protocol==="https:"&&!window.claude||/^(localhost|127\.0\.0\.1)$/.test(location.hostname))navigator.serviceWorker?.register("sw.js").then(swKeep).catch(()=>{})
 }
